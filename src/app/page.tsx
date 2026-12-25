@@ -4,10 +4,7 @@ import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import { siteConfig } from "@/data/siteConfig";
 import { HeroSection } from "@/components/HeroSection";
 import { ProductCatalogue } from "@/components/ProductCatalogue";
-import { WhyChooseUsSection } from "@/components/WhyChooseUsSection";
 import { IndustriesInteractive } from "@/components/IndustriesInteractive";
-import { EnquiryProcess } from "@/components/EnquiryProcess";
-import { FaqAccordion } from "@/components/FaqAccordion";
 import { ContactSection } from "@/components/ContactSection";
 import { Reveal } from "@/components/Reveal";
 import { CompanyPhotoInteractive } from "@/components/CompanyPhotoInteractive";
@@ -107,11 +104,6 @@ export default function HomePage() {
       </section>
 
       {/* ================================================================
-          WHY CHOOSE US — Hairline 4-Column Architectural Strip
-          ================================================================ */}
-      <WhyChooseUsSection />
-
-      {/* ================================================================
           INDUSTRIES / APPLICATIONS — Interactive Split Explorer
           ================================================================ */}
       <section className="py-16 sm:py-24">
@@ -141,16 +133,6 @@ export default function HomePage() {
           <IndustriesInteractive />
         </div>
       </section>
-
-      {/* ================================================================
-          HOW PRODUCT ENQUIRIES WORK (Minimalist Stepper)
-          ================================================================ */}
-      <EnquiryProcess />
-
-      {/* ================================================================
-          FREQUENTLY ASKED QUESTIONS (Clean Hairline Accordion)
-          ================================================================ */}
-      <FaqAccordion />
 
       {/* ================================================================
           CONTACT & BUSINESS ENQUIRY

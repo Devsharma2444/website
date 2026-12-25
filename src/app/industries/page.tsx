@@ -1,7 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
 import { IndustriesInteractive } from "@/components/IndustriesInteractive";
-import { EnquiryProcess } from "@/components/EnquiryProcess";
 
 export const metadata: Metadata = {
   title: "Industries & Applications",
@@ -22,7 +21,7 @@ export default function IndustriesPage() {
             <div className="mt-4 h-[2px] w-12 bg-[#9E7D32]" />
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
               Explore common B2B and B2C application areas for electronic buzzers,
-              electronic buzzers, coils, water saver alarms, and LED lighting products.
+              coils, water saver alarms, and LED lighting products.
             </p>
           </div>
         </div>
@@ -34,9 +33,6 @@ export default function IndustriesPage() {
           <IndustriesInteractive />
         </div>
       </section>
-
-      {/* Direct enquiry stepper */}
-      <EnquiryProcess />
     </div>
   );
 }

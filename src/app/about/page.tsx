@@ -5,9 +5,6 @@ import { ArrowRight, CheckCircle2, MapPin, MessageCircle } from "lucide-react";
 import { siteConfig } from "@/data/siteConfig";
 import { productCategories } from "@/data/products";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
-import { WhyChooseUsSection } from "@/components/WhyChooseUsSection";
-import { EnquiryProcess } from "@/components/EnquiryProcess";
-import { FaqAccordion } from "@/components/FaqAccordion";
 import { Reveal } from "@/components/Reveal";
 import { CompanyPhotoInteractive } from "@/components/CompanyPhotoInteractive";
 
@@ -95,17 +92,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Why Choose Us */}
-      <WhyChooseUsSection />
-
-      {/* Interactive Enquiry Process */}
-      <EnquiryProcess />
-
-      {/* Interactive FAQ Accordion */}
-      <FaqAccordion />
-
       {/* Quick Location Card */}
-      <section className="py-16 sm:py-20">
+      <section className="border-t border-slate-200/80 py-16 sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-start justify-between gap-6 rounded-2xl border border-slate-200 bg-[#F7F8FA] p-8 sm:p-10 md:flex-row md:items-center">
             <div className="flex items-start gap-4">
