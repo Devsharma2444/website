@@ -58,10 +58,10 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
             <Reveal className="lg:col-span-6">
-              <CompanyPhotoInteractive showLocationCard />
+              <CompanyPhotoInteractive />
             </Reveal>
 
-            <Reveal delayMs={80} className="pt-4 lg:col-span-6 lg:pt-0">
+            <Reveal delayMs={80} className="lg:col-span-6">
               <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#111827] sm:text-[2.75rem] sm:leading-[1.08]">
                 {siteConfig.aboutCopy.heading}
               </h2>
