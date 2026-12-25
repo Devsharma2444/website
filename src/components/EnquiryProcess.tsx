@@ -99,7 +99,7 @@ export function EnquiryProcess() {
                     <Icon className="h-4 w-4" />
                   </span>
                   <span
-                    className={`font-mono text-xs font-medium tabular-nums ${
+                    className={`font-sans text-xs font-medium tabular-nums ${
                       active ? "text-[#861B49]" : "text-slate-400"
                     }`}
                   >
@@ -133,7 +133,7 @@ export function EnquiryProcess() {
           className="animate-panel-in mt-8 flex flex-col items-start justify-between gap-6 md:flex-row md:items-center"
         >
           <div className="max-w-2xl">
-            <p className="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-[#B88D1D]">
+            <p className="font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-[#B88D1D]">
               Step {activeStep.number} / 04
             </p>
             <h3 className="mt-1.5 font-display text-2xl font-semibold text-[#111827]">

@@ -191,7 +191,7 @@ export function EnquiryForm({
         </p>
 
         {referenceId && (
-          <p className="mt-5 font-mono text-xs font-semibold text-navy-900">
+          <p className="mt-5 font-sans text-xs font-semibold text-navy-900">
             <span className="text-slate-500">Reference ID:</span>{" "}
             <span className="text-[#8E1C4D]">{referenceId}</span>
           </p>

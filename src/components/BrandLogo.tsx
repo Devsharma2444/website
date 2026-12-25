@@ -201,7 +201,7 @@ export function SignboardLogoLockup({ className = "" }: { className?: string }) 
         </span>
       </div>
 
-      <span className="mt-2.5 text-center font-mono text-[9px] font-semibold uppercase tracking-[0.15em] text-[#64748B]">
+      <span className="mt-2.5 text-center font-sans text-[9px] font-semibold uppercase tracking-[0.15em] text-[#64748B]">
         Electronics &amp; Electrical Manufacturing
         <br />
         Gandhinagar, Gujarat

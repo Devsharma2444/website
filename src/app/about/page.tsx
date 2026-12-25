@@ -118,7 +118,7 @@ export default function AboutPage() {
                 </h2>
                 <div className="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-600">
                   <p>{siteConfig.address.full}</p>
-                  <p className="font-mono text-xs text-slate-500">
+                  <p className="font-sans text-xs text-slate-500">
                     GST No.: {siteConfig.gstNumber} · Phone: {siteConfig.contact.phoneDisplay} · {siteConfig.contact.email}
                   </p>
                 </div>

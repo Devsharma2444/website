@@ -52,7 +52,7 @@ export function ProductCard({ product, onQuickView }: ProductCardProps) {
 
       {/* Card Content */}
       <div className="flex flex-1 flex-col p-5 sm:p-6">
-        <div className="flex items-center justify-between gap-2 font-mono text-[10.5px] uppercase tracking-[0.12em]">
+        <div className="flex items-center justify-between gap-2 font-sans text-[10.5px] uppercase tracking-[0.12em]">
           <span className="font-semibold text-[#861B49]">
             {category?.shortName ?? "Component"}
           </span>

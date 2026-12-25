@@ -283,7 +283,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
             className="w-full bg-transparent text-sm text-[#111827] placeholder:text-slate-400 focus:outline-none"
           />
           {toast ? (
-            <span className="shrink-0 font-mono text-[11px] font-semibold text-emerald-700">
+            <span className="shrink-0 font-sans text-[11px] font-semibold text-emerald-700">
               {toast}
             </span>
           ) : (
@@ -310,7 +310,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
           ) : (
             grouped.map((section) => (
               <div key={section.group} className="mb-2 last:mb-0">
-                <p className="px-3 pb-1 pt-2 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-400">
+                <p className="px-3 pb-1 pt-2 font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-400">
                   {section.group}
                 </p>
                 <ul>
@@ -368,20 +368,20 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
         <div className="flex items-center justify-between border-t border-slate-100 bg-[#FAFAFB] px-4 py-2 text-[11px] text-slate-500">
           <div className="flex items-center gap-3">
             <span>
-              <kbd className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-[10px] text-slate-600">
+              <kbd className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-sans text-[10px] text-slate-600">
                 ↑↓
               </kbd>{" "}
               navigate
             </span>
             <span>
-              <kbd className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-[10px] text-slate-600">
+              <kbd className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-sans text-[10px] text-slate-600">
                 ↵
               </kbd>{" "}
               select
             </span>
           </div>
           <span>
-            <kbd className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-[10px] text-slate-600">
+            <kbd className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-sans text-[10px] text-slate-600">
               esc
             </kbd>{" "}
             close

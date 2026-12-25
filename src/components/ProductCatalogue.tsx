@@ -81,7 +81,7 @@ export function ProductCatalogue({
                     active ? "bg-[#861B49]" : "bg-transparent group-hover:bg-slate-200"
                   }`}
                 />
-                <span className="font-mono text-[10px] font-medium uppercase tracking-[0.14em] text-slate-400">
+                <span className="font-sans text-[10px] font-medium uppercase tracking-[0.14em] text-slate-400">
                   {count} {count === 1 ? "Item" : "Items"}
                 </span>
                 <span
@@ -272,7 +272,7 @@ export function ProductCatalogue({
                   </Link>
 
                   <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-2 font-mono text-[10.5px] uppercase tracking-[0.1em]">
+                    <div className="flex flex-wrap items-center gap-2 font-sans text-[10.5px] uppercase tracking-[0.1em]">
                       <span className="font-semibold text-[#861B49]">
                         {cat?.shortName ?? "Component"}
                       </span>

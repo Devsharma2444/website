@@ -82,7 +82,7 @@ export function ProductImageViewer({ src, alt, sku }: ProductImageViewerProps) {
         </div>
 
         <div className="flex items-center justify-between border-t border-slate-200/80 bg-white px-5 py-3.5">
-          <span className="font-mono text-xs font-semibold uppercase tracking-wider text-navy-900">
+          <span className="font-sans text-xs font-semibold uppercase tracking-wider text-navy-900">
             Ref: {sku}
           </span>
           <span className="text-xs font-medium text-slate-500">

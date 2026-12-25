@@ -143,7 +143,7 @@ export function QuoteDrawer() {
                           >
                             {product.name}
                           </Link>
-                          <p className="font-mono text-[10px] text-slate-500">
+                          <p className="font-sans text-[10px] text-slate-500">
                             {product.sku}
                           </p>
                         </div>

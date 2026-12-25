@@ -33,7 +33,7 @@
   /* Typography */
   --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-outfit), var(--font-plus-jakarta), ui-sans-serif, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+  --font-mono: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
@@ -207,17 +207,121 @@
   transform: translateX(120%) skewX(-20deg);
 }
 
+/* Premium Hero Headline Entrance (Masked Curtain Rise + Subtle One-Time Sheen) */
+@keyframes heroWordRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 108%, 0);
+    filter: blur(4px);
+  }
+  60% {
+    opacity: 1;
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    filter: blur(0px);
+  }
+}
+
+@keyframes heroAccentSheen {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: 0% 0;
+  }
+}
+
+@keyframes heroLineDraw {
+  0% {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-word {
+  animation: heroWordRise 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--hero-delay, 0s) both;
+  will-change: transform, opacity, filter;
+}
+
+.hero-word-accent {
+  background-image: linear-gradient(
+    110deg,
+    #861b49 0%,
+    #861b49 38%,
+    #c04a7b 47%,
+    #d4aa37 50%,
+    #c04a7b 53%,
+    #861b49 62%,
+    #861b49 100%
+  );
+  background-size: 260% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation:
+    heroWordRise 0.95s cubic-bezier(0.16, 1, 0.3, 1) var(--hero-delay, 0.3s) both,
+    heroAccentSheen 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.95s 1 forwards;
+  will-change: transform, opacity, filter, background-position;
+}
+
+.hero-rule {
+  transform-origin: left center;
+  animation: heroLineDraw 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.62s both;
+}
+
+.hero-fade-up {
+  animation: heroFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) var(--hero-delay, 0.58s) both;
+  will-change: transform, opacity;
+}
+
+@media (max-width: 1023px) {
+  .hero-rule {
+    transform-origin: center center;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
   .reveal,
   .animate-panel-in,
-  .animate-modal-in {
+  .animate-modal-in,
+  .hero-word,
+  .hero-rule,
+  .hero-fade-up {
     opacity: 1 !important;
     transform: none !important;
+    filter: none !important;
     animation: none !important;
     transition: none !important;
+  }
+  .hero-word-accent {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    animation: none !important;
+    background: none !important;
+    color: #861b49 !important;
   }
   .animate-ping-soft {
     animation: none !important;

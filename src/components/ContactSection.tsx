@@ -84,7 +84,7 @@ export function ContactSection({
                         Open in Google Maps
                         <ExternalLink className="h-3 w-3" />
                       </a>
-                      <span className="font-mono text-[11px] text-slate-400">
+                      <span className="font-sans text-[11px] text-slate-400">
                         {siteConfig.address.plusCode}
                       </span>
                     </div>
@@ -97,7 +97,7 @@ export function ContactSection({
                   <div className="min-w-0 flex-1">
                     <p className="font-semibold text-[#111827]">GST Number</p>
                     <div className="mt-0.5 flex items-center gap-2">
-                      <p className="font-mono text-sm font-medium text-slate-700">
+                      <p className="font-sans text-sm font-medium text-slate-700">
                         {siteConfig.gstNumber}
                       </p>
                       <CopyButton value={siteConfig.gstNumber} label="GST number" />
@@ -156,7 +156,7 @@ export function ContactSection({
             {/* Minimalist Google Maps Frame */}
             <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
               <div className="flex items-center justify-between border-b border-slate-100 px-5 py-3">
-                <span className="font-mono text-[10.5px] font-medium uppercase tracking-[0.14em] text-slate-500">
+                <span className="font-sans text-[10.5px] font-medium uppercase tracking-[0.14em] text-slate-500">
                   Location Map · GEMA F-10, Sector 25
                 </span>
                 <a

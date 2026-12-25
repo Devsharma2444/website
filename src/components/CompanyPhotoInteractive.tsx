@@ -200,7 +200,7 @@ export function CompanyPhotoInteractive({
               <div className="flex items-start justify-between gap-2">
                 {activeData === "brand" && (
                   <div>
-                    <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8E1C4D]">
+                    <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8E1C4D]">
                       Official Facility
                     </p>
                     <p className="mt-1 font-display text-base font-bold text-[#0F172A]">
@@ -214,11 +214,11 @@ export function CompanyPhotoInteractive({
 
                 {activeData === "gst" && (
                   <div className="min-w-0 flex-1">
-                    <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8F6B0F]">
+                    <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8F6B0F]">
                       GST Registered
                     </p>
                     <div className="mt-1 flex items-center justify-between gap-2">
-                      <span className="font-mono text-sm font-bold text-[#0F172A]">
+                      <span className="font-sans text-sm font-bold text-[#0F172A]">
                         {siteConfig.gstNumber}
                       </span>
                       <CopyButton value={siteConfig.gstNumber} label="GST number" />
@@ -231,7 +231,7 @@ export function CompanyPhotoInteractive({
 
                 {activeData === "location" && (
                   <div className="min-w-0 flex-1">
-                    <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8E1C4D]">
+                    <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8E1C4D]">
                       Exact Location
                     </p>
                     <p className="mt-1 text-xs leading-snug text-[#0F172A]">
@@ -290,7 +290,7 @@ export function CompanyPhotoInteractive({
                 <MapPin className="h-5 w-5" />
               </div>
               <div className="min-w-0 flex-1">
-                <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#C99A1E]">
+                <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#C99A1E]">
                   Manufacturing Base
                 </p>
                 <p className="mt-0.5 text-sm font-bold text-navy-900">

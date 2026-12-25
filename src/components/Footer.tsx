@@ -110,7 +110,7 @@ export function Footer() {
 
           {/* Quick links */}
           <div className="lg:col-span-2">
-            <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#111827]">
+            <h3 className="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-[#111827]">
               Navigation
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -129,7 +129,7 @@ export function Footer() {
 
           {/* Product Categories */}
           <div className="lg:col-span-3">
-            <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#111827]">
+            <h3 className="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-[#111827]">
               Categories
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -157,7 +157,7 @@ export function Footer() {
 
           {/* Contact Details */}
           <div className="lg:col-span-3">
-            <h3 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#111827]">
+            <h3 className="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-[#111827]">
               Contact
             </h3>
             <ul className="mt-4 space-y-3 text-sm text-slate-500">
@@ -203,7 +203,7 @@ export function Footer() {
           <p>
             &copy; {year} {siteConfig.businessName}. All rights reserved.
           </p>
-          <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-slate-500">
+          <p className="font-sans text-[11px] uppercase tracking-[0.1em] text-slate-500">
             GST No.: {siteConfig.gstNumber} · Gandhinagar, Gujarat
           </p>
         </div>

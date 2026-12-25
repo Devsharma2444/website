@@ -23,17 +23,53 @@ export default function HomePage() {
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
             {/* Left column */}
             <div className="text-center lg:col-span-7 lg:text-left">
-              <h1 className="font-display text-4xl font-semibold tracking-[-0.035em] text-[#111827] sm:text-5xl lg:text-[4.25rem] lg:leading-[1.04]">
-                Precision Electronics.
-                <br />
-                <span className="text-[#861B49]">Reliable Manufacturing.</span>
+              <h1 className="font-display text-4xl font-semibold tracking-[-0.035em] text-[#111827] sm:text-5xl lg:text-[4.25rem] lg:leading-[1.06]">
+                <span className="block overflow-hidden pb-[0.14em] -mb-[0.14em]">
+                  <span
+                    className="hero-word inline-block"
+                    style={{ "--hero-delay": "0.06s" } as React.CSSProperties}
+                  >
+                    Precision
+                  </span>{" "}
+                  <span
+                    className="hero-word inline-block"
+                    style={{ "--hero-delay": "0.18s" } as React.CSSProperties}
+                  >
+                    Electronics.
+                  </span>
+                </span>
+                <span className="block overflow-hidden pb-[0.18em] -mb-[0.18em]">
+                  <span
+                    className="hero-word-accent inline-block"
+                    style={{ "--hero-delay": "0.32s" } as React.CSSProperties}
+                  >
+                    Reliable
+                  </span>{" "}
+                  <span
+                    className="hero-word-accent inline-block"
+                    style={{ "--hero-delay": "0.44s" } as React.CSSProperties}
+                  >
+                    Manufacturing.
+                  </span>
+                </span>
               </h1>
 
-              <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg lg:mx-0">
+              <div
+                aria-hidden="true"
+                className="hero-rule mx-auto mt-6 h-[2px] w-14 rounded-full bg-gradient-to-r from-[#861B49] to-[#B88D1D] lg:mx-0"
+              />
+
+              <p
+                className="hero-fade-up mx-auto mt-5 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg lg:mx-0"
+                style={{ "--hero-delay": "0.62s" } as React.CSSProperties}
+              >
                 Your Trusted Electronics Manufacturing Partner in Gandhinagar, Gujarat.
               </p>
 
-              <p className="mx-auto mt-3 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs font-medium tracking-[0.04em] text-slate-400 sm:text-[13px] lg:mx-0 lg:justify-start">
+              <p
+                className="hero-fade-up mx-auto mt-3 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-xs font-medium tracking-[0.04em] text-slate-400 sm:text-[13px] lg:mx-0 lg:justify-start"
+                style={{ "--hero-delay": "0.74s" } as React.CSSProperties}
+              >
                 <span>PCBs</span>
                 <span aria-hidden="true">·</span>
                 <span>Electronic Buzzers</span>
@@ -46,7 +82,10 @@ export default function HomePage() {
               </p>
 
               {/* Calm dual CTAs: 1 solid primary + 1 quiet link CTA */}
-              <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6 lg:justify-start">
+              <div
+                className="hero-fade-up mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6 lg:justify-start"
+                style={{ "--hero-delay": "0.86s" } as React.CSSProperties}
+              >
                 <Link
                   href="/products"
                   className="btn-sheen group inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#111827] px-7 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#861B49] active:scale-[0.985] sm:w-auto"
@@ -79,7 +118,7 @@ export default function HomePage() {
                     aria-hidden="true"
                     className="absolute left-0 right-0 top-0 h-[2px] origin-left scale-x-0 bg-[#861B49] transition-transform duration-300 group-hover:scale-x-100"
                   />
-                  <span className="font-mono text-[10.5px] font-medium uppercase tracking-[0.14em] text-[#B88D1D]">
+                  <span className="font-sans text-[10.5px] font-semibold uppercase tracking-[0.16em] tabular-nums text-[#B88D1D]">
                     {String(idx + 1).padStart(2, "0")} · {item.badge}
                   </span>
                   <h2 className="mt-2.5 font-display text-lg font-semibold tracking-[-0.015em] text-[#111827]">

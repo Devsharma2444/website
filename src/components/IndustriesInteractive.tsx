@@ -79,7 +79,7 @@ export function IndustriesInteractive() {
               />
               <span className="flex min-w-0 items-center gap-4">
                 <span
-                  className={`font-mono text-xs font-medium tabular-nums transition-colors ${
+                  className={`font-sans text-xs font-medium tabular-nums transition-colors ${
                     isActive ? "text-[#B88D1D]" : "text-slate-400"
                   }`}
                 >
@@ -112,7 +112,7 @@ export function IndustriesInteractive() {
             <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-[#F8F9FA] text-[#861B49]">
               <ActiveIcon className="h-5 w-5" />
             </span>
-            <span className="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-slate-400">
+            <span className="font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-slate-400">
               Application Scope
             </span>
           </div>
@@ -127,7 +127,7 @@ export function IndustriesInteractive() {
 
           {/* Clean hairline use-cases list */}
           <div className="mt-8 border-t border-slate-100 pt-6">
-            <p className="font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-slate-400">
+            <p className="font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-slate-400">
               Typical Use Cases
             </p>
             <ul className="mt-4 divide-y divide-slate-100">

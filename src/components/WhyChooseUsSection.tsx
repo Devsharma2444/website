@@ -41,7 +41,7 @@ export function WhyChooseUsSection() {
                     <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-[#F8F9FA] text-[#111827] transition-colors duration-300 group-hover:border-[#861B49] group-hover:bg-[#861B49] group-hover:text-white">
                       <Icon className="h-4.5 w-4.5" />
                     </span>
-                    <span className="font-mono text-[10.5px] font-medium uppercase tracking-[0.12em] text-slate-400">
+                    <span className="font-sans text-[10.5px] font-medium uppercase tracking-[0.12em] text-slate-400">
                       {item.tag}
                     </span>
                   </div>

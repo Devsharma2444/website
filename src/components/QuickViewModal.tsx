@@ -82,7 +82,7 @@ export function QuickViewModal({ product, onClose }: QuickViewModalProps) {
 
         {/* Details side */}
         <div className="flex flex-col p-6 sm:p-8 md:col-span-6">
-          <div className="flex items-center gap-2 pr-10 font-mono text-[11px] font-semibold uppercase tracking-[0.12em]">
+          <div className="flex items-center gap-2 pr-10 font-sans text-[11px] font-semibold uppercase tracking-[0.12em]">
             <span className="text-[#8E1C4D]">{category?.shortName ?? "Component"}</span>
             <span className="text-slate-300">·</span>
             <span className="text-slate-500">{product.sku}</span>

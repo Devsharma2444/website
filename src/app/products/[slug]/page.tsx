@@ -107,7 +107,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
 
           {/* Product Details */}
           <div className="lg:col-span-6">
-            <div className="flex flex-wrap items-center gap-3 font-mono text-xs font-semibold uppercase tracking-[0.14em]">
+            <div className="flex flex-wrap items-center gap-3 font-sans text-xs font-semibold uppercase tracking-[0.14em]">
               {category && (
                 <span className="text-[#8E1C4D]">{category.name}</span>
               )}
@@ -146,7 +146,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
 
             {/* Key Visual / Product Highlights */}
             <div className="mt-9 border-t border-slate-200 pt-7">
-              <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400">
+              <h2 className="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400">
                 Product Highlights
               </h2>
               <ul className="mt-4 space-y-2.5 text-sm text-[#111827]">
@@ -161,7 +161,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
 
             {/* Typical Applications */}
             <div className="mt-7 border-t border-slate-200 pt-7">
-              <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400">
+              <h2 className="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400">
                 Typical Applications
               </h2>
               <ul className="mt-3 space-y-1.5 text-sm text-slate-600">
@@ -180,7 +180,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
                 <h2 className="font-display text-lg font-semibold text-[#111827]">
                   Technical Specifications
                 </h2>
-                <span className="inline-flex w-fit items-center gap-1.5 font-mono text-[10.5px] font-semibold uppercase tracking-[0.1em] text-[#8F6B0F]">
+                <span className="inline-flex w-fit items-center gap-1.5 font-sans text-[10.5px] font-semibold uppercase tracking-[0.1em] text-[#8F6B0F]">
                   <Info className="h-3.5 w-3.5" />
                   Confirmed on Enquiry
                 </span>

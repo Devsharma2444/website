@@ -8,7 +8,7 @@ export default function NotFound() {
       <div className="flex h-16 w-16 items-center justify-center rounded-3xl bg-electric-50 text-electric-500">
         <Compass className="h-8 w-8" />
       </div>
-      <p className="mt-6 font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent-orange">
+      <p className="mt-6 font-sans text-xs font-semibold uppercase tracking-[0.2em] text-accent-orange">
         Error 404 · Page Not Found
       </p>
       <h1 className="mt-3 font-display text-5xl font-extrabold uppercase tracking-tight text-navy-900 sm:text-6xl">
