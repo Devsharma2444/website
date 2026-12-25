@@ -74,7 +74,7 @@ export function ProductImageViewer({ src, alt, sku }: ProductImageViewerProps) {
               setLightboxOpen(true);
             }}
             aria-label="Open full-screen image preview"
-            className="absolute bottom-3.5 right-3.5 inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/95 px-3 py-1.5 text-xs font-semibold text-[#0F172A] shadow-sm backdrop-blur-sm transition-all hover:border-[#8E1C4D] hover:text-[#8E1C4D]"
+            className="absolute bottom-3.5 right-3.5 inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/95 px-3 py-1.5 text-xs font-semibold text-[#0F172A] shadow-sm backdrop-blur-sm transition-all hover:border-[#1E324B] hover:text-[#1E324B]"
           >
             <Expand className="h-3.5 w-3.5" />
             <span>Zoom</span>

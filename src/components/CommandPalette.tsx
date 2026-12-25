@@ -332,7 +332,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
                             <span
                               className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border transition-colors ${
                                 selected
-                                  ? "border-[#861B49]/25 bg-[#F9F2F5] text-[#861B49]"
+                                  ? "border-[#1E324B]/25 bg-[#F1F5F9] text-[#1E324B]"
                                   : "border-slate-200 bg-white text-slate-500"
                               }`}
                             >
@@ -350,7 +350,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
                           <ArrowRight
                             className={`h-3.5 w-3.5 shrink-0 transition-all ${
                               selected
-                                ? "translate-x-0 text-[#861B49] opacity-100"
+                                ? "translate-x-0 text-[#1E324B] opacity-100"
                                 : "-translate-x-1 opacity-0"
                             }`}
                           />
@@ -365,7 +365,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
         </div>
 
         {/* Footer keyboard hints */}
-        <div className="flex items-center justify-between border-t border-slate-100 bg-[#FAFAFB] px-4 py-2 text-[11px] text-slate-500">
+        <div className="flex items-center justify-between border-t border-slate-100 bg-[#F7F8FA] px-4 py-2 text-[11px] text-slate-500">
           <div className="flex items-center gap-3">
             <span>
               <kbd className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-sans text-[10px] text-slate-600">

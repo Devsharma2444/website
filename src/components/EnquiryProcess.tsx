@@ -53,11 +53,11 @@ export function EnquiryProcess() {
   const progressPct = ((activeIndex + 1) / steps.length) * 100;
 
   return (
-    <section className="border-y border-slate-200/80 bg-[#FAFAFB] py-16 sm:py-24">
+    <section className="border-y border-slate-200/80 bg-[#F7F8FA] py-16 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#111827] sm:text-4xl">
-            How Product Enquiries <span className="text-[#861B49]">Work</span>
+          <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#0B1220] sm:text-4xl">
+            How Product Enquiries <span className="text-[#4A5C73]">Work</span>
           </h2>
           <p className="mt-3 text-base text-slate-500">
             Select any step to see how direct enquiries flow from shortlist to dispatch.
@@ -82,9 +82,9 @@ export function EnquiryProcess() {
                   aria-hidden="true"
                   className={`absolute left-0 right-0 top-[-1px] h-[2px] transition-all duration-300 ${
                     active
-                      ? "bg-[#861B49]"
+                      ? "bg-[#1E324B]"
                       : passed
-                      ? "bg-[#B88D1D]/70"
+                      ? "bg-[#9E7D32]/70"
                       : "bg-transparent group-hover:bg-slate-300"
                   }`}
                 />
@@ -92,7 +92,7 @@ export function EnquiryProcess() {
                   <span
                     className={`flex h-9 w-9 items-center justify-center rounded-lg border transition-colors ${
                       active
-                        ? "border-[#861B49] bg-[#861B49] text-white"
+                        ? "border-[#1E324B] bg-[#1E324B] text-white"
                         : "border-slate-200 bg-white text-slate-600 group-hover:border-slate-300 group-hover:text-[#111827]"
                     }`}
                   >
@@ -100,7 +100,7 @@ export function EnquiryProcess() {
                   </span>
                   <span
                     className={`font-sans text-xs font-medium tabular-nums ${
-                      active ? "text-[#861B49]" : "text-slate-400"
+                      active ? "text-[#1E324B]" : "text-slate-400"
                     }`}
                   >
                     {step.number}
@@ -122,7 +122,7 @@ export function EnquiryProcess() {
         {/* Hairline Progress Track */}
         <div className="h-px w-full bg-slate-200">
           <div
-            className="h-[2px] -translate-y-[0.5px] bg-[#861B49] transition-all duration-500 ease-out"
+            className="h-[2px] -translate-y-[0.5px] bg-[#1E324B] transition-all duration-500 ease-out"
             style={{ width: `${progressPct}%` }}
           />
         </div>
@@ -133,7 +133,7 @@ export function EnquiryProcess() {
           className="animate-panel-in mt-8 flex flex-col items-start justify-between gap-6 md:flex-row md:items-center"
         >
           <div className="max-w-2xl">
-            <p className="font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-[#B88D1D]">
+            <p className="font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-[#9E7D32]">
               Step {activeStep.number} / 04
             </p>
             <h3 className="mt-1.5 font-display text-2xl font-semibold text-[#111827]">
@@ -145,7 +145,7 @@ export function EnquiryProcess() {
           </div>
           <Link
             href={activeStep.actionHref}
-            className="btn-sheen shrink-0 inline-flex items-center gap-2 rounded-full bg-[#111827] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#861B49]"
+            className="btn-sheen shrink-0 inline-flex items-center gap-2 rounded-full bg-[#111827] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E324B]"
           >
             <span>{activeStep.actionLabel}</span>
             <ArrowRight className="h-4 w-4" />

@@ -72,13 +72,13 @@ export function ProductCatalogue({
                 type="button"
                 onClick={() => setSelectedCategory(active ? "all" : category.id)}
                 className={`group relative flex flex-col items-start p-5 text-left transition-colors ${
-                  active ? "bg-[#F8F9FA]" : "bg-white hover:bg-[#FAFAFB]"
+                  active ? "bg-[#F8F9FA]" : "bg-white hover:bg-[#F7F8FA]"
                 }`}
               >
                 <span
                   aria-hidden="true"
                   className={`absolute left-0 right-0 top-0 h-[2px] transition-colors ${
-                    active ? "bg-[#861B49]" : "bg-transparent group-hover:bg-slate-200"
+                    active ? "bg-[#1E324B]" : "bg-transparent group-hover:bg-slate-200"
                   }`}
                 />
                 <span className="font-sans text-[10px] font-medium uppercase tracking-[0.14em] text-slate-400">
@@ -86,7 +86,7 @@ export function ProductCatalogue({
                 </span>
                 <span
                   className={`mt-1.5 font-display text-base font-semibold tracking-[-0.01em] ${
-                    active ? "text-[#861B49]" : "text-[#111827]"
+                    active ? "text-[#1E324B]" : "text-[#111827]"
                   }`}
                 >
                   {category.shortName}
@@ -121,7 +121,7 @@ export function ProductCatalogue({
             All ({products.length})
             <span
               aria-hidden="true"
-              className={`absolute bottom-0 left-0 right-0 h-[2px] bg-[#861B49] transition-transform duration-300 origin-left ${
+              className={`absolute bottom-0 left-0 right-0 h-[2px] bg-[#1E324B] transition-transform duration-300 origin-left ${
                 selectedCategory === "all" ? "scale-x-100" : "scale-x-0"
               }`}
             />
@@ -145,7 +145,7 @@ export function ProductCatalogue({
                 {category.shortName}
                 <span
                   aria-hidden="true"
-                  className={`absolute bottom-0 left-0 right-0 h-[2px] bg-[#861B49] transition-transform duration-300 origin-left ${
+                  className={`absolute bottom-0 left-0 right-0 h-[2px] bg-[#1E324B] transition-transform duration-300 origin-left ${
                     active ? "scale-x-100" : "scale-x-0"
                   }`}
                 />
@@ -165,7 +165,7 @@ export function ProductCatalogue({
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search products or SKU..."
                 aria-label="Search products"
-                className="w-full rounded-full border border-slate-200 bg-[#F8F9FA] py-1.5 pl-9 pr-8 text-xs text-[#111827] placeholder:text-slate-400 transition-colors focus:border-[#861B49] focus:bg-white focus:outline-none"
+                className="w-full rounded-full border border-slate-200 bg-[#F8F9FA] py-1.5 pl-9 pr-8 text-xs text-[#111827] placeholder:text-slate-400 transition-colors focus:border-[#1E324B] focus:bg-white focus:outline-none"
               />
               {searchQuery && (
                 <button
@@ -229,7 +229,7 @@ export function ProductCatalogue({
           <button
             type="button"
             onClick={() => setSelectedCategory("all")}
-            className="link-underline text-xs font-semibold text-[#861B49]"
+            className="link-underline text-xs font-semibold text-[#1E324B]"
           >
             Show all
           </button>
@@ -256,7 +256,7 @@ export function ProductCatalogue({
               return (
                 <div
                   key={product.slug}
-                  className="group flex flex-col gap-4 py-5 transition-colors hover:bg-[#FAFAFB] sm:flex-row sm:items-center sm:px-3"
+                  className="group flex flex-col gap-4 py-5 transition-colors hover:bg-[#F7F8FA] sm:flex-row sm:items-center sm:px-3"
                 >
                   <Link
                     href={`/products/${product.slug}`}
@@ -273,13 +273,13 @@ export function ProductCatalogue({
 
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2 font-sans text-[10.5px] uppercase tracking-[0.1em]">
-                      <span className="font-semibold text-[#861B49]">
+                      <span className="font-semibold text-[#1E324B]">
                         {cat?.shortName ?? "Component"}
                       </span>
                       <span className="text-slate-300">·</span>
                       <span className="text-slate-400">{product.sku}</span>
                     </div>
-                    <h3 className="mt-1 font-display text-lg font-semibold text-[#111827] group-hover:text-[#861B49]">
+                    <h3 className="mt-1 font-display text-lg font-semibold text-[#111827] group-hover:text-[#1E324B]">
                       <Link href={`/products/${product.slug}`}>{product.name}</Link>
                     </h3>
                     <p className="mt-0.5 line-clamp-1 text-sm text-slate-500">
@@ -292,7 +292,7 @@ export function ProductCatalogue({
                       type="button"
                       onClick={() => setQuickViewProduct(product)}
                       aria-label={`Quick view ${product.name}`}
-                      className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-500 transition-colors hover:border-[#861B49] hover:text-[#861B49]"
+                      className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-500 transition-colors hover:border-[#1E324B] hover:text-[#1E324B]"
                     >
                       <Eye className="h-4 w-4" />
                     </button>
@@ -309,7 +309,7 @@ export function ProductCatalogue({
                       className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
                         inQuote
                           ? "bg-[#111827] text-white hover:bg-[#1F2937]"
-                          : "bg-[#861B49] text-white hover:bg-[#6B143A]"
+                          : "bg-[#1E324B] text-white hover:bg-[#132235]"
                       }`}
                     >
                       {inQuote ? (
@@ -344,7 +344,7 @@ export function ProductCatalogue({
               setSelectedCategory("all");
               setSearchQuery("");
             }}
-            className="mt-5 rounded-full bg-[#111827] px-5 py-2 text-xs font-semibold text-white hover:bg-[#861B49]"
+            className="mt-5 rounded-full bg-[#111827] px-5 py-2 text-xs font-semibold text-white hover:bg-[#1E324B]"
           >
             Reset Filters
           </button>

@@ -18,13 +18,13 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
   return (
     <div className="bg-surface/40">
       {/* Page Header — Pure Minimalist Architectural */}
-      <section className="border-b border-slate-200/80 bg-[#FAFAFB]">
+      <section className="border-b border-slate-200/80 bg-[#F7F8FA]">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
           <div className="max-w-3xl">
             <h1 className="font-display text-4xl font-semibold tracking-[-0.03em] text-[#111827] sm:text-5xl">
               Contact Us &amp; Get a Quote
             </h1>
-            <div className="mt-4 h-[2px] w-12 bg-[#B88D1D]" />
+            <div className="mt-4 h-[2px] w-12 bg-[#9E7D32]" />
             <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
               Send your business enquiry, product question, or quantity requirement directly
               to Gard Electro-Mech.

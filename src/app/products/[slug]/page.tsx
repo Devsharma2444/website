@@ -109,7 +109,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
           <div className="lg:col-span-6">
             <div className="flex flex-wrap items-center gap-3 font-sans text-xs font-semibold uppercase tracking-[0.14em]">
               {category && (
-                <span className="text-[#8E1C4D]">{category.name}</span>
+                <span className="text-[#1E324B]">{category.name}</span>
               )}
               <span className="text-slate-400">·</span>
               <span className="text-slate-500">{product.sku}</span>
@@ -127,7 +127,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link
                 href={`/contact?product=${encodeURIComponent(product.slug)}`}
-                className="btn-sheen inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#111827] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#861B49]"
+                className="btn-sheen inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#111827] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E324B]"
               >
                 <MessageSquareText className="h-4 w-4" />
                 Enquire Now
@@ -152,7 +152,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
               <ul className="mt-4 space-y-2.5 text-sm text-[#111827]">
                 {product.highlights.map((highlight) => (
                   <li key={highlight} className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#861B49]" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1E324B]" />
                     <span>{highlight}</span>
                   </li>
                 ))}
@@ -167,7 +167,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
               <ul className="mt-3 space-y-1.5 text-sm text-slate-600">
                 {product.applications.map((app) => (
                   <li key={app} className="flex items-center gap-2.5">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#B88D1D]" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#9E7D32]" />
                     <span>{app}</span>
                   </li>
                 ))}
@@ -176,11 +176,11 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
 
             {/* Specifications Table (Strictly Editable Placeholders — No Invented Specs) */}
             <div className="mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-white">
-              <div className="flex flex-col justify-between gap-2 border-b border-slate-200 bg-[#FAFAFB] px-6 py-4 sm:flex-row sm:items-center">
+              <div className="flex flex-col justify-between gap-2 border-b border-slate-200 bg-[#F7F8FA] px-6 py-4 sm:flex-row sm:items-center">
                 <h2 className="font-display text-lg font-semibold text-[#111827]">
                   Technical Specifications
                 </h2>
-                <span className="inline-flex w-fit items-center gap-1.5 font-sans text-[10.5px] font-semibold uppercase tracking-[0.1em] text-[#8F6B0F]">
+                <span className="inline-flex w-fit items-center gap-1.5 font-sans text-[10.5px] font-semibold uppercase tracking-[0.1em] text-[#7C6126]">
                   <Info className="h-3.5 w-3.5" />
                   Confirmed on Enquiry
                 </span>
@@ -211,7 +211,7 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
                 href="/products"
                 className="link-underline text-sm font-semibold text-[#111827]"
               >
-                <ArrowLeft className="h-4 w-4 text-[#861B49]" />
+                <ArrowLeft className="h-4 w-4 text-[#1E324B]" />
                 <span>Back to All Products</span>
               </Link>
             </div>

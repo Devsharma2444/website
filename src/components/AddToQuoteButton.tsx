@@ -20,7 +20,7 @@ export function AddToQuoteButton({ slug, className = "" }: AddToQuoteButtonProps
       className={`inline-flex items-center justify-center gap-2 rounded-full border px-6 py-3.5 text-sm font-semibold transition-all hover:-translate-y-0.5 ${
         inQuote
           ? "border-[#0F172A] bg-[#0F172A] text-white hover:bg-[#1E293B]"
-          : "border-slate-300 bg-white text-[#0F172A] hover:border-[#8E1C4D] hover:text-[#8E1C4D]"
+          : "border-slate-300 bg-white text-[#0F172A] hover:border-[#1E324B] hover:text-[#1E324B]"
       } ${className}`}
     >
       {inQuote ? (

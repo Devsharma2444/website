@@ -171,14 +171,14 @@ export function CompanyPhotoInteractive({
                   aria-expanded={isActive}
                   className={`relative flex h-8 w-8 items-center justify-center rounded-full border-2 border-white shadow-md transition-all duration-200 ${
                     isActive
-                      ? "scale-110 bg-[#8E1C4D] text-white"
-                      : "bg-[#0F172A]/90 text-white hover:scale-110 hover:bg-[#8E1C4D]"
+                      ? "scale-110 bg-[#1E324B] text-white"
+                      : "bg-[#0F172A]/90 text-white hover:scale-110 hover:bg-[#1E324B]"
                   }`}
                 >
                   {!isPinned && !isActive && (
                     <span
                       aria-hidden="true"
-                      className="animate-ping-soft pointer-events-none absolute inset-0 rounded-full bg-[#C99A1E]"
+                      className="animate-ping-soft pointer-events-none absolute inset-0 rounded-full bg-[#9E7D32]"
                     />
                   )}
                   <Icon className="relative h-3.5 w-3.5" />
@@ -200,7 +200,7 @@ export function CompanyPhotoInteractive({
               <div className="flex items-start justify-between gap-2">
                 {activeData === "brand" && (
                   <div>
-                    <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8E1C4D]">
+                    <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1E324B]">
                       Official Facility
                     </p>
                     <p className="mt-1 font-display text-base font-bold text-[#0F172A]">
@@ -214,7 +214,7 @@ export function CompanyPhotoInteractive({
 
                 {activeData === "gst" && (
                   <div className="min-w-0 flex-1">
-                    <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8F6B0F]">
+                    <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#7C6126]">
                       GST Registered
                     </p>
                     <div className="mt-1 flex items-center justify-between gap-2">
@@ -231,7 +231,7 @@ export function CompanyPhotoInteractive({
 
                 {activeData === "location" && (
                   <div className="min-w-0 flex-1">
-                    <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#8E1C4D]">
+                    <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1E324B]">
                       Exact Location
                     </p>
                     <p className="mt-1 text-xs leading-snug text-[#0F172A]">
@@ -242,7 +242,7 @@ export function CompanyPhotoInteractive({
                         href={siteConfig.maps.directionsUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#8E1C4D] hover:underline"
+                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#1E324B] hover:underline"
                       >
                         Open Maps
                         <ExternalLink className="h-3 w-3" />
@@ -269,7 +269,7 @@ export function CompanyPhotoInteractive({
             type="button"
             onClick={() => setLightboxOpen(true)}
             aria-label="Expand company photo full screen"
-            className="absolute right-4 top-4 z-20 inline-flex items-center gap-1.5 rounded-full border border-slate-200/90 bg-white/95 px-3 py-1.5 text-xs font-semibold text-[#0F172A] shadow-sm backdrop-blur-sm transition-all hover:border-[#8E1C4D] hover:text-[#8E1C4D]"
+            className="absolute right-4 top-4 z-20 inline-flex items-center gap-1.5 rounded-full border border-slate-200/90 bg-white/95 px-3 py-1.5 text-xs font-semibold text-[#0F172A] shadow-sm backdrop-blur-sm transition-all hover:border-[#1E324B] hover:text-[#1E324B]"
           >
             <Expand className="h-3.5 w-3.5" />
             <span>Expand</span>
@@ -286,11 +286,11 @@ export function CompanyPhotoInteractive({
         {showLocationCard && (
           <div className="absolute -bottom-5 left-4 right-4 z-20 rounded-xl border border-slate-200 bg-white/95 p-4 backdrop-blur-md shadow-sm sm:left-5 sm:right-auto sm:max-w-sm">
             <div className="flex items-start gap-3">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#FAF0F4] text-[#8E1C4D]">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F1F5F9] text-[#1E324B]">
                 <MapPin className="h-5 w-5" />
               </div>
               <div className="min-w-0 flex-1">
-                <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#C99A1E]">
+                <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.14em] text-[#9E7D32]">
                   Manufacturing Base
                 </p>
                 <p className="mt-0.5 text-sm font-bold text-navy-900">
@@ -304,7 +304,7 @@ export function CompanyPhotoInteractive({
                     href={siteConfig.maps.directionsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#8E1C4D] hover:underline"
+                    className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#1E324B] hover:underline"
                   >
                     Directions
                     <ExternalLink className="h-3 w-3" />

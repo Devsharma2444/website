@@ -23,7 +23,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
             {/* Left column */}
             <div className="text-center lg:col-span-7 lg:text-left">
-              <h1 className="font-display text-4xl font-semibold tracking-[-0.035em] text-[#111827] sm:text-5xl lg:text-[4.25rem] lg:leading-[1.06]">
+              <h1 className="font-display text-4xl font-semibold tracking-[-0.035em] text-[#0B1220] sm:text-5xl lg:text-[4.25rem] lg:leading-[1.06]">
                 <span className="block overflow-hidden pb-[0.14em] -mb-[0.14em]">
                   <span
                     className="hero-word inline-block"
@@ -56,7 +56,7 @@ export default function HomePage() {
 
               <div
                 aria-hidden="true"
-                className="hero-rule mx-auto mt-6 h-[2px] w-14 rounded-full bg-gradient-to-r from-[#861B49] to-[#B88D1D] lg:mx-0"
+                className="hero-rule mx-auto mt-6 h-[1.5px] w-14 rounded-full bg-gradient-to-r from-[#1E324B] to-[#9E7D32] lg:mx-0"
               />
 
               <p
@@ -88,7 +88,7 @@ export default function HomePage() {
               >
                 <Link
                   href="/products"
-                  className="btn-sheen group inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#111827] px-7 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#861B49] active:scale-[0.985] sm:w-auto"
+                  className="btn-sheen group inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#111827] px-7 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#1E324B] active:scale-[0.985] sm:w-auto"
                 >
                   <span>Explore Our Products</span>
                   <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
@@ -98,7 +98,7 @@ export default function HomePage() {
                   className="link-underline group py-2 text-sm font-semibold text-[#111827]"
                 >
                   <span>Get a Business Enquiry</span>
-                  <ArrowUpRight className="h-4 w-4 text-[#861B49] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <ArrowUpRight className="h-4 w-4 text-[#1E324B] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </Link>
               </div>
             </div>
@@ -113,12 +113,12 @@ export default function HomePage() {
           <div className="mt-16 grid grid-cols-1 divide-y divide-slate-200 border-y border-slate-200 sm:mt-20 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
             {siteConfig.heroHighlights.map((item, idx) => (
               <Reveal key={item.title} delayMs={idx * 55}>
-                <div className="group relative h-full py-7 transition-colors hover:bg-[#FAFAFB] sm:px-6 lg:first:pl-2 lg:last:pr-2">
+                <div className="group relative h-full py-7 transition-colors hover:bg-[#F7F8FA] sm:px-6 lg:first:pl-2 lg:last:pr-2">
                   <span
                     aria-hidden="true"
-                    className="absolute left-0 right-0 top-0 h-[2px] origin-left scale-x-0 bg-[#861B49] transition-transform duration-300 group-hover:scale-x-100"
+                    className="absolute left-0 right-0 top-0 h-[2px] origin-left scale-x-0 bg-[#1E324B] transition-transform duration-300 group-hover:scale-x-100"
                   />
-                  <span className="font-sans text-[10.5px] font-semibold uppercase tracking-[0.16em] tabular-nums text-[#B88D1D]">
+                  <span className="font-sans text-[10.5px] font-semibold uppercase tracking-[0.16em] tabular-nums text-[#9E7D32]">
                     {String(idx + 1).padStart(2, "0")} · {item.badge}
                   </span>
                   <h2 className="mt-2.5 font-display text-lg font-semibold tracking-[-0.015em] text-[#111827]">
@@ -142,9 +142,9 @@ export default function HomePage() {
           <Reveal>
             <div className="mb-10 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
               <div className="max-w-2xl">
-                <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#111827] sm:text-[2.75rem] sm:leading-[1.08]">
+                <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#0B1220] sm:text-[2.75rem] sm:leading-[1.08]">
                   Manufactured Electronics &amp;{" "}
-                  <span className="text-[#861B49]">Electrical Products</span>
+                  <span className="text-[#4A5C73]">Electrical Products</span>
                 </h2>
                 <p className="mt-3 text-base text-slate-500">
                   Switch between grid and list views, filter by category, preview details, or
@@ -156,7 +156,7 @@ export default function HomePage() {
                 className="link-underline group w-fit pb-1 text-sm font-semibold text-[#111827]"
               >
                 <span>Open Full Catalogue</span>
-                <ArrowUpRight className="h-4 w-4 text-[#861B49]" />
+                <ArrowUpRight className="h-4 w-4 text-[#1E324B]" />
               </Link>
             </div>
           </Reveal>
@@ -168,7 +168,7 @@ export default function HomePage() {
       {/* ================================================================
           ABOUT US — Real Company Entrance Photo + Clean Editorial Copy
           ================================================================ */}
-      <section id="about" className="border-y border-slate-200/80 bg-[#FAFAFB] py-16 sm:py-24">
+      <section id="about" className="border-y border-slate-200/80 bg-[#F7F8FA] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
             <Reveal className="lg:col-span-6">
@@ -180,7 +180,7 @@ export default function HomePage() {
                 {siteConfig.aboutCopy.heading}
               </h2>
 
-              <div className="mt-4 h-[2px] w-12 bg-[#B88D1D]" />
+              <div className="mt-4 h-[1.5px] w-12 bg-[#9E7D32]" />
 
               <p className="mt-6 text-base leading-relaxed text-slate-600 sm:text-[17px]">
                 {siteConfig.aboutCopy.description}
@@ -193,7 +193,7 @@ export default function HomePage() {
                   "Direct coordination from Sector 25, GIDC Rd, Gandhinagar",
                 ].map((point) => (
                   <li key={point} className="flex items-center gap-3 py-3.5">
-                    <Check className="h-4 w-4 shrink-0 text-[#861B49]" />
+                    <Check className="h-4 w-4 shrink-0 text-[#1E324B]" />
                     <span>{point}</span>
                   </li>
                 ))}
@@ -202,7 +202,7 @@ export default function HomePage() {
               <div className="mt-8 flex flex-wrap items-center gap-6">
                 <Link
                   href="/about"
-                  className="btn-sheen inline-flex items-center gap-2 rounded-full bg-[#111827] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#861B49]"
+                  className="btn-sheen inline-flex items-center gap-2 rounded-full bg-[#111827] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E324B]"
                 >
                   <span>Learn More About Us</span>
                   <ArrowRight className="h-4 w-4" />
@@ -212,7 +212,7 @@ export default function HomePage() {
                   className="link-underline text-sm font-semibold text-[#111827]"
                 >
                   <span>Talk to Our Team</span>
-                  <ArrowUpRight className="h-4 w-4 text-[#861B49]" />
+                  <ArrowUpRight className="h-4 w-4 text-[#1E324B]" />
                 </Link>
               </div>
             </Reveal>
@@ -233,9 +233,9 @@ export default function HomePage() {
           <Reveal>
             <div className="mb-10 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
               <div className="max-w-2xl">
-                <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#111827] sm:text-[2.75rem] sm:leading-[1.08]">
+                <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#0B1220] sm:text-[2.75rem] sm:leading-[1.08]">
                   Where Our Products{" "}
-                  <span className="text-[#861B49]">Are Applied</span>
+                  <span className="text-[#4A5C73]">Are Applied</span>
                 </h2>
                 <p className="mt-3 text-base text-slate-500">
                   Select an application sector to explore typical use cases and relevant
@@ -247,7 +247,7 @@ export default function HomePage() {
                 className="link-underline w-fit pb-1 text-sm font-semibold text-[#111827]"
               >
                 <span>View All Applications</span>
-                <ArrowUpRight className="h-4 w-4 text-[#861B49]" />
+                <ArrowUpRight className="h-4 w-4 text-[#1E324B]" />
               </Link>
             </div>
           </Reveal>
@@ -269,7 +269,7 @@ export default function HomePage() {
       {/* ================================================================
           CONTACT & BUSINESS ENQUIRY
           ================================================================ */}
-      <div className="border-t border-slate-200/80 bg-[#FAFAFB]">
+      <div className="border-t border-slate-200/80 bg-[#F7F8FA]">
         <ContactSection compact />
       </div>
     </div>

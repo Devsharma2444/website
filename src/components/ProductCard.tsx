@@ -42,7 +42,7 @@ export function ProductCard({ product, onQuickView }: ProductCardProps) {
             type="button"
             onClick={() => onQuickView(product)}
             aria-label={`Quick view ${product.name}`}
-            className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full border border-slate-200/90 bg-white/95 px-3 py-1.5 text-[11px] font-semibold text-[#111827] shadow-sm backdrop-blur-sm transition-all duration-200 hover:border-[#861B49] hover:text-[#861B49] sm:translate-y-2 sm:opacity-0 sm:group-hover:translate-y-0 sm:group-hover:opacity-100 sm:focus-visible:translate-y-0 sm:focus-visible:opacity-100"
+            className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full border border-slate-200/90 bg-white/95 px-3 py-1.5 text-[11px] font-semibold text-[#111827] shadow-sm backdrop-blur-sm transition-all duration-200 hover:border-[#1E324B] hover:text-[#1E324B] sm:translate-y-2 sm:opacity-0 sm:group-hover:translate-y-0 sm:group-hover:opacity-100 sm:focus-visible:translate-y-0 sm:focus-visible:opacity-100"
           >
             <Eye className="h-3 w-3" />
             <span>Quick View</span>
@@ -53,13 +53,13 @@ export function ProductCard({ product, onQuickView }: ProductCardProps) {
       {/* Card Content */}
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         <div className="flex items-center justify-between gap-2 font-sans text-[10.5px] uppercase tracking-[0.12em]">
-          <span className="font-semibold text-[#861B49]">
+          <span className="font-semibold text-[#1E324B]">
             {category?.shortName ?? "Component"}
           </span>
           <span className="text-slate-400">{product.sku}</span>
         </div>
 
-        <h3 className="mt-2.5 font-display text-lg font-semibold leading-snug tracking-[-0.01em] text-[#111827] transition-colors group-hover:text-[#861B49]">
+        <h3 className="mt-2.5 font-display text-lg font-semibold leading-snug tracking-[-0.01em] text-[#111827] transition-colors group-hover:text-[#1E324B]">
           <Link href={`/products/${product.slug}`}>{product.name}</Link>
         </h3>
 
@@ -74,7 +74,7 @@ export function ProductCard({ product, onQuickView }: ProductCardProps) {
             className="link-underline text-[13px] font-semibold text-[#111827]"
           >
             <span>Details</span>
-            <ArrowUpRight className="h-3.5 w-3.5 text-slate-400 transition-colors group-hover:text-[#861B49]" />
+            <ArrowUpRight className="h-3.5 w-3.5 text-slate-400 transition-colors group-hover:text-[#1E324B]" />
           </Link>
 
           <button
@@ -83,7 +83,7 @@ export function ProductCard({ product, onQuickView }: ProductCardProps) {
             className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition-all active:scale-[0.97] ${
               inQuote
                 ? "bg-[#111827] text-white hover:bg-[#1F2937]"
-                : "border border-slate-200 bg-white text-[#111827] hover:border-[#861B49] hover:bg-[#861B49] hover:text-white"
+                : "border border-slate-200 bg-white text-[#111827] hover:border-[#1E324B] hover:bg-[#1E324B] hover:text-white"
             }`}
           >
             {inQuote ? (

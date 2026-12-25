@@ -21,14 +21,14 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
   return (
     <div className="bg-white">
       {/* Page Header — Pure Minimalist Architectural */}
-      <section className="border-b border-slate-200/80 bg-[#FAFAFB]">
+      <section className="border-b border-slate-200/80 bg-[#F7F8FA]">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div className="max-w-2xl">
               <h1 className="font-display text-4xl font-semibold tracking-[-0.03em] text-[#111827] sm:text-5xl">
                 Our Product Catalogue
               </h1>
-              <div className="mt-4 h-[2px] w-12 bg-[#B88D1D]" />
+              <div className="mt-4 h-[2px] w-12 bg-[#9E7D32]" />
               <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
                 Browse all five core categories manufactured by Gard Electro-Mech. Select any
                 item to view details or submit a direct B2B/B2C enquiry.
@@ -36,7 +36,7 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
             </div>
             <Link
               href="/contact"
-              className="btn-sheen inline-flex w-fit items-center gap-2 rounded-full bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#861B49]"
+              className="btn-sheen inline-flex w-fit items-center gap-2 rounded-full bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E324B]"
             >
               Request a Bulk Quote
               <ArrowRight className="h-4 w-4" />
@@ -68,7 +68,7 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/contact?product=Other%20Electronic%20%2F%20Electrical%20Components"
-                className="btn-sheen inline-flex items-center gap-2 rounded-full bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#861B49]"
+                className="btn-sheen inline-flex items-center gap-2 rounded-full bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E324B]"
               >
                 Send Custom Enquiry
                 <ArrowRight className="h-4 w-4" />

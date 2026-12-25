@@ -63,7 +63,7 @@ export function QuoteDrawer() {
         {/* Header */}
         <div className="flex items-center justify-between border-b border-slate-200 px-6 py-5">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FAF0F4] text-[#8E1C4D]">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#F1F5F9] text-[#1E324B]">
               <ClipboardList className="h-4 w-4" />
             </div>
             <div>
@@ -103,7 +103,7 @@ export function QuoteDrawer() {
               <Link
                 href="/products"
                 onClick={closeDrawer}
-                className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#8E1C4D] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#70143B]"
+                className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#1E324B] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#132235]"
               >
                 Browse Products
                 <ArrowRight className="h-4 w-4" />
@@ -139,7 +139,7 @@ export function QuoteDrawer() {
                           <Link
                             href={`/products/${product.slug}`}
                             onClick={closeDrawer}
-                            className="line-clamp-1 text-sm font-bold text-[#0F172A] hover:text-[#8E1C4D]"
+                            className="line-clamp-1 text-sm font-bold text-[#0F172A] hover:text-[#1E324B]"
                           >
                             {product.name}
                           </Link>
@@ -206,7 +206,7 @@ export function QuoteDrawer() {
             <Link
               href="/contact?from=quote-list"
               onClick={closeDrawer}
-              className="btn-sheen flex w-full items-center justify-center gap-2 rounded-full bg-[#8E1C4D] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#70143B]"
+              className="btn-sheen flex w-full items-center justify-center gap-2 rounded-full bg-[#1E324B] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#132235]"
             >
               <span>Proceed to Enquiry Form</span>
               <ArrowRight className="h-4 w-4" />

@@ -83,7 +83,7 @@ export function QuickViewModal({ product, onClose }: QuickViewModalProps) {
         {/* Details side */}
         <div className="flex flex-col p-6 sm:p-8 md:col-span-6">
           <div className="flex items-center gap-2 pr-10 font-sans text-[11px] font-semibold uppercase tracking-[0.12em]">
-            <span className="text-[#8E1C4D]">{category?.shortName ?? "Component"}</span>
+            <span className="text-[#1E324B]">{category?.shortName ?? "Component"}</span>
             <span className="text-slate-300">·</span>
             <span className="text-slate-500">{product.sku}</span>
           </div>
@@ -99,7 +99,7 @@ export function QuickViewModal({ product, onClose }: QuickViewModalProps) {
           <ul className="mt-5 space-y-2 text-sm text-[#0F172A]">
             {product.highlights.map((h) => (
               <li key={h} className="flex items-start gap-2">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#8E1C4D]" />
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1E324B]" />
                 <span>{h}</span>
               </li>
             ))}
@@ -115,7 +115,7 @@ export function QuickViewModal({ product, onClose }: QuickViewModalProps) {
               className={`flex w-full items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-colors ${
                 inQuote
                   ? "bg-[#0F172A] text-white hover:bg-[#1E293B]"
-                  : "btn-sheen bg-[#8E1C4D] text-white hover:bg-[#70143B]"
+                  : "btn-sheen bg-[#1E324B] text-white hover:bg-[#132235]"
               }`}
             >
               {inQuote ? (

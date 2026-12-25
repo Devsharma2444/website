@@ -43,8 +43,8 @@ export function FaqAccordion() {
     <section className="bg-white py-16 sm:py-24">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <div>
-          <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#111827] sm:text-4xl">
-            Frequently Asked <span className="text-[#861B49]">Questions</span>
+          <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#0B1220] sm:text-4xl">
+            Frequently Asked <span className="text-[#4A5C73]">Questions</span>
           </h2>
           <p className="mt-2.5 text-base text-slate-500">
             Quick answers for B2B buyers, dealers, and individual product enquiries.
@@ -66,8 +66,8 @@ export function FaqAccordion() {
                   <span
                     className={`font-display text-base font-semibold transition-colors sm:text-lg ${
                       isOpen
-                        ? "text-[#861B49]"
-                        : "text-[#111827] group-hover:text-[#861B49]"
+                        ? "text-[#1E324B]"
+                        : "text-[#111827] group-hover:text-[#1E324B]"
                     }`}
                   >
                     {item.question}
@@ -75,7 +75,7 @@ export function FaqAccordion() {
                   <span
                     className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border transition-all duration-300 ${
                       isOpen
-                        ? "rotate-45 border-[#861B49] bg-[#861B49] text-white"
+                        ? "rotate-45 border-[#1E324B] bg-[#1E324B] text-white"
                         : "border-slate-200 text-slate-500 group-hover:border-slate-400 group-hover:text-[#111827]"
                     }`}
                   >

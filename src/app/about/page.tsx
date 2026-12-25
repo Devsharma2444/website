@@ -21,13 +21,13 @@ export default function AboutPage() {
   return (
     <div className="bg-white">
       {/* Page Header — Pure Minimalist Architectural */}
-      <section className="border-b border-slate-200/80 bg-[#FAFAFB]">
+      <section className="border-b border-slate-200/80 bg-[#F7F8FA]">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
           <div className="max-w-3xl">
             <h1 className="font-display text-4xl font-semibold tracking-[-0.03em] text-[#111827] sm:text-5xl">
               {siteConfig.aboutCopy.heading}
             </h1>
-            <div className="mt-4 h-[2px] w-12 bg-[#B88D1D]" />
+            <div className="mt-4 h-[2px] w-12 bg-[#9E7D32]" />
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
               {siteConfig.aboutCopy.description}
             </p>
@@ -64,9 +64,9 @@ export default function AboutPage() {
                   <Link
                     key={cat.id}
                     href={`/products?category=${cat.id}`}
-                    className="flex items-center gap-2.5 rounded-xl border border-slate-200 bg-[#FAFAFB] px-4 py-2.5 text-sm font-medium text-[#111827] transition-colors hover:border-[#861B49] hover:text-[#861B49]"
+                    className="flex items-center gap-2.5 rounded-xl border border-slate-200 bg-[#F7F8FA] px-4 py-2.5 text-sm font-medium text-[#111827] transition-colors hover:border-[#1E324B] hover:text-[#1E324B]"
                   >
-                    <CheckCircle2 className="h-4 w-4 shrink-0 text-[#861B49]" />
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-[#1E324B]" />
                     <span>{cat.shortName}</span>
                   </Link>
                 ))}
@@ -107,9 +107,9 @@ export default function AboutPage() {
       {/* Quick Location Card */}
       <section className="py-16 sm:py-20">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col items-start justify-between gap-6 rounded-2xl border border-slate-200 bg-[#FAFAFB] p-8 sm:p-10 md:flex-row md:items-center">
+          <div className="flex flex-col items-start justify-between gap-6 rounded-2xl border border-slate-200 bg-[#F7F8FA] p-8 sm:p-10 md:flex-row md:items-center">
             <div className="flex items-start gap-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#FCF8EB] text-[#C99A1E]">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#F8F6F1] text-[#9E7D32]">
                 <MapPin className="h-6 w-6" />
               </div>
               <div>

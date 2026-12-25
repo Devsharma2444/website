@@ -31,9 +31,9 @@ export function ContactSection({
         {showHeading && (
           <div className="mb-12 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
             <div className="max-w-2xl">
-              <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#111827] sm:text-[2.75rem] sm:leading-[1.08]">
+              <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#0B1220] sm:text-[2.75rem] sm:leading-[1.08]">
                 Connect with{" "}
-                <span className="whitespace-nowrap text-[#861B49]">Gard Electro-Mech</span>
+                <span className="whitespace-nowrap text-[#4A5C73]">Gard Electro-Mech</span>
               </h2>
               <p className="mt-3 text-base text-slate-500">
                 Reach out directly for B2B wholesale enquiries, custom component requests,
@@ -63,7 +63,7 @@ export function ContactSection({
               <div className="mt-5 divide-y divide-slate-100 text-sm">
                 {/* Address */}
                 <div className="flex items-start gap-3 pb-4">
-                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#B88D1D]" />
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#9E7D32]" />
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center justify-between gap-2">
                       <p className="font-semibold text-[#111827]">
@@ -79,7 +79,7 @@ export function ContactSection({
                         href={siteConfig.maps.directionsUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#861B49] hover:underline"
+                        className="inline-flex items-center gap-1 text-xs font-semibold text-[#1E324B] hover:underline"
                       >
                         Open in Google Maps
                         <ExternalLink className="h-3 w-3" />
@@ -113,7 +113,7 @@ export function ContactSection({
                     <div className="mt-0.5 flex items-center gap-2">
                       <a
                         href={`tel:${siteConfig.contact.phoneHref}`}
-                        className="font-medium text-slate-700 hover:text-[#861B49]"
+                        className="font-medium text-slate-700 hover:text-[#1E324B]"
                       >
                         {siteConfig.contact.phoneDisplay}
                       </a>
@@ -130,7 +130,7 @@ export function ContactSection({
                     <div className="mt-0.5 flex items-center gap-2">
                       <a
                         href={`mailto:${siteConfig.contact.email}`}
-                        className="break-all font-medium text-slate-700 hover:text-[#861B49]"
+                        className="break-all font-medium text-slate-700 hover:text-[#1E324B]"
                       >
                         {siteConfig.contact.email}
                       </a>
@@ -163,7 +163,7 @@ export function ContactSection({
                   href={siteConfig.maps.directionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#861B49] hover:underline"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#1E324B] hover:underline"
                 >
                   Directions
                   <ExternalLink className="h-3 w-3" />
@@ -171,7 +171,7 @@ export function ContactSection({
               </div>
               <div className="relative h-64 w-full bg-[#F4F5F7] sm:h-72">
                 <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
-                  <MapPin className="h-6 w-6 text-[#861B49]/60" />
+                  <MapPin className="h-6 w-6 text-[#1E324B]/60" />
                   <p className="mt-2 text-xs font-semibold text-[#111827]">
                     GARD Electro-Mech · Sector 25, Gandhinagar
                   </p>

@@ -34,7 +34,7 @@ export function Footer() {
   const whatsappUrl = buildWhatsAppUrl();
 
   return (
-    <footer className="border-t border-slate-200 bg-[#FAFAFB] text-slate-600">
+    <footer className="border-t border-slate-200 bg-[#F7F8FA] text-slate-600">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         {/* Clean open CTA row separated by a single bottom hairline */}
         <div className="mb-14 flex flex-col items-start justify-between gap-6 border-b border-slate-200 pb-12 lg:flex-row lg:items-center">
@@ -50,7 +50,7 @@ export function Footer() {
           <div className="flex flex-wrap items-center gap-3">
             <Link
               href="/contact"
-              className="btn-sheen inline-flex items-center gap-2 rounded-full bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#861B49]"
+              className="btn-sheen inline-flex items-center gap-2 rounded-full bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E324B]"
             >
               <span>Get a Business Enquiry</span>
               <ArrowUpRight className="h-4 w-4" />
@@ -90,7 +90,7 @@ export function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Gard Electro-Mech on ${social.name}`}
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 transition-colors hover:border-[#861B49] hover:text-[#861B49]"
+                    className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 transition-colors hover:border-[#1E324B] hover:text-[#1E324B]"
                   >
                     <SocialIcon name={social.name} />
                   </a>
@@ -146,7 +146,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/products"
-                  className="link-underline font-semibold text-[#861B49]"
+                  className="link-underline font-semibold text-[#1E324B]"
                 >
                   <span>Full Catalogue</span>
                   <ArrowUpRight className="h-3.5 w-3.5" />
@@ -162,14 +162,14 @@ export function Footer() {
             </h3>
             <ul className="mt-4 space-y-3 text-sm text-slate-500">
               <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#B88D1D]" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#9E7D32]" />
                 <span>{siteConfig.address.full}</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-slate-400" />
                 <a
                   href={`tel:${siteConfig.contact.phoneHref}`}
-                  className="font-medium text-[#111827] transition-colors hover:text-[#861B49]"
+                  className="font-medium text-[#111827] transition-colors hover:text-[#1E324B]"
                 >
                   {siteConfig.contact.phoneDisplay}
                 </a>
@@ -178,7 +178,7 @@ export function Footer() {
                 <Mail className="h-4 w-4 shrink-0 text-slate-400" />
                 <a
                   href={`mailto:${siteConfig.contact.email}`}
-                  className="whitespace-nowrap transition-colors hover:text-[#861B49]"
+                  className="whitespace-nowrap transition-colors hover:text-[#1E324B]"
                 >
                   {siteConfig.contact.email}
                 </a>

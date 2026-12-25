@@ -16,9 +16,9 @@ export function WhyChooseUsSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="max-w-2xl">
-            <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#111827] sm:text-[2.75rem] sm:leading-[1.08]">
+            <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#0B1220] sm:text-[2.75rem] sm:leading-[1.08]">
               Built for Dependable{" "}
-              <span className="text-[#861B49]">Manufacturing Partnerships</span>
+              <span className="text-[#4A5C73]">Manufacturing Partnerships</span>
             </h2>
             <p className="mt-3 text-base text-slate-500">
               Direct communication, multiple electronic product categories, and consistent
@@ -32,13 +32,13 @@ export function WhyChooseUsSection() {
             const Icon = iconMap[item.icon];
             return (
               <Reveal key={item.title} delayMs={idx * 60}>
-                <div className="group relative flex h-full flex-col py-8 transition-colors hover:bg-[#FAFAFB] sm:px-7 lg:first:pl-2 lg:last:pr-2">
+                <div className="group relative flex h-full flex-col py-8 transition-colors hover:bg-[#F7F8FA] sm:px-7 lg:first:pl-2 lg:last:pr-2">
                   <span
                     aria-hidden="true"
-                    className="absolute left-0 right-0 top-0 h-[2px] origin-left scale-x-0 bg-[#B88D1D] transition-transform duration-300 group-hover:scale-x-100"
+                    className="absolute left-0 right-0 top-0 h-[2px] origin-left scale-x-0 bg-[#9E7D32] transition-transform duration-300 group-hover:scale-x-100"
                   />
                   <div className="flex items-center justify-between">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-[#F8F9FA] text-[#111827] transition-colors duration-300 group-hover:border-[#861B49] group-hover:bg-[#861B49] group-hover:text-white">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-[#F8F9FA] text-[#111827] transition-colors duration-300 group-hover:border-[#1E324B] group-hover:bg-[#1E324B] group-hover:text-white">
                       <Icon className="h-4.5 w-4.5" />
                     </span>
                     <span className="font-sans text-[10.5px] font-medium uppercase tracking-[0.12em] text-slate-400">

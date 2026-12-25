@@ -1,34 +1,35 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Gard Electro-Mech — Minimalist Architectural Palette */
-  --color-navy-950: #0b0f17;
+  /* Gard Electro-Mech — Ultra-Minimalist Architectural Palette */
+  --color-navy-950: #0b1220;
   --color-navy-900: #111827;
-  --color-navy-800: #1f2937;
-  --color-navy-700: #374151;
+  --color-navy-800: #1e2f45;
+  --color-navy-700: #334155;
 
-  /* Authentic heritage brand accents (used with calm restraint) */
-  --color-brand-maroon: #861b49;
-  --color-brand-maroon-dark: #6b143a;
-  --color-brand-maroon-soft: #f9f2f5;
-  --color-brand-gold: #b88d1d;
-  --color-brand-gold-light: #d4aa37;
-  --color-brand-gold-soft: #fbf8ef;
+  /* Restrained Steel-Navy & Executive Slate UI accents
+     (Authentic maroon & gold live inside the GEM signboard logo plaque) */
+  --color-brand-maroon: #1e324b;
+  --color-brand-maroon-dark: #132235;
+  --color-brand-maroon-soft: #f1f5f9;
+  --color-brand-gold: #9e7d32;
+  --color-brand-gold-light: #c4a459;
+  --color-brand-gold-soft: #f8f6f1;
   --color-brand-crimson: #dc2626;
 
   /* Consistent legacy utility mappings */
-  --color-electric-500: #861b49;
-  --color-electric-600: #6b143a;
-  --color-electric-400: #d4aa37;
-  --color-electric-50: #f9f2f5;
+  --color-electric-500: #1e324b;
+  --color-electric-600: #132235;
+  --color-electric-400: #4a5c73;
+  --color-electric-50: #f1f5f9;
 
-  --color-accent-orange: #b88d1d;
-  --color-accent-orange-soft: #fbf8ef;
+  --color-accent-orange: #9e7d32;
+  --color-accent-orange-soft: #f8f6f1;
 
   /* Minimalist pure & whisper-neutral surfaces */
-  --color-surface: #f8f9fa;
-  --color-surface-card: #f4f5f7;
-  --color-line: #e5e7eb;
+  --color-surface: #f7f8fa;
+  --color-surface-card: #f2f4f7;
+  --color-line: #e6eaf0;
 
   /* Typography */
   --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
@@ -53,12 +54,12 @@
   }
 
   ::selection {
-    background-color: #861b49;
+    background-color: #1e324b;
     color: #ffffff;
   }
 
   :focus-visible {
-    outline: 2px solid #861b49;
+    outline: 2px solid #1e324b;
     outline-offset: 2px;
   }
 }
@@ -264,13 +265,13 @@
 .hero-word-accent {
   background-image: linear-gradient(
     110deg,
-    #861b49 0%,
-    #861b49 38%,
-    #c04a7b 47%,
-    #d4aa37 50%,
-    #c04a7b 53%,
-    #861b49 62%,
-    #861b49 100%
+    #4a5c73 0%,
+    #4a5c73 38%,
+    #8296ae 47%,
+    #cbd5e1 50%,
+    #8296ae 53%,
+    #4a5c73 62%,
+    #4a5c73 100%
   );
   background-size: 260% 100%;
   background-position: 100% 0;
@@ -321,7 +322,7 @@
     filter: none !important;
     animation: none !important;
     background: none !important;
-    color: #861b49 !important;
+    color: #4a5c73 !important;
   }
   .animate-ping-soft {
     animation: none !important;

@@ -41,7 +41,7 @@ export function BackToTop() {
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       aria-label="Scroll back to top"
       tabIndex={visible ? 0 : -1}
-      className={`fixed bottom-5 left-5 z-40 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/95 text-[#111827] shadow-md backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:text-[#861B49] sm:bottom-6 sm:left-6 ${
+      className={`fixed bottom-5 left-5 z-40 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/95 text-[#111827] shadow-md backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:text-[#1E324B] sm:bottom-6 sm:left-6 ${
         visible
           ? "translate-y-0 opacity-100"
           : "pointer-events-none translate-y-3 opacity-0"
@@ -65,7 +65,7 @@ export function BackToTop() {
           cy="22"
           r={radius}
           fill="none"
-          stroke="#861B49"
+          stroke="#1E324B"
           strokeWidth="1.75"
           strokeLinecap="round"
           strokeDasharray={circumference}

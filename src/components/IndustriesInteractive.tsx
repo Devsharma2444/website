@@ -67,20 +67,20 @@ export function IndustriesInteractive() {
               className={`group relative flex w-full items-center justify-between gap-4 py-5 pl-5 pr-6 text-left transition-colors ${
                 isActive
                   ? "bg-[#F8F9FA] text-[#111827]"
-                  : "bg-white text-slate-600 hover:bg-[#FAFAFB] hover:text-[#111827]"
+                  : "bg-white text-slate-600 hover:bg-[#F7F8FA] hover:text-[#111827]"
               }`}
             >
               {/* Left accent hairline indicator */}
               <span
                 aria-hidden="true"
                 className={`absolute bottom-0 left-0 top-0 w-[2px] transition-all duration-300 ${
-                  isActive ? "bg-[#861B49]" : "bg-transparent group-hover:bg-slate-300"
+                  isActive ? "bg-[#1E324B]" : "bg-transparent group-hover:bg-slate-300"
                 }`}
               />
               <span className="flex min-w-0 items-center gap-4">
                 <span
                   className={`font-sans text-xs font-medium tabular-nums transition-colors ${
-                    isActive ? "text-[#B88D1D]" : "text-slate-400"
+                    isActive ? "text-[#9E7D32]" : "text-slate-400"
                   }`}
                 >
                   {indexLabel}
@@ -92,7 +92,7 @@ export function IndustriesInteractive() {
               <ArrowRight
                 className={`h-4 w-4 shrink-0 transition-all duration-300 ${
                   isActive
-                    ? "translate-x-0 text-[#861B49]"
+                    ? "translate-x-0 text-[#1E324B]"
                     : "-translate-x-1 text-slate-300 group-hover:translate-x-0 group-hover:text-slate-500"
                 }`}
               />
@@ -109,7 +109,7 @@ export function IndustriesInteractive() {
       >
         <div>
           <div className="flex items-center justify-between gap-4">
-            <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-[#F8F9FA] text-[#861B49]">
+            <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-[#F8F9FA] text-[#1E324B]">
               <ActiveIcon className="h-5 w-5" />
             </span>
             <span className="font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-slate-400">
@@ -138,7 +138,7 @@ export function IndustriesInteractive() {
                 >
                   <span
                     aria-hidden="true"
-                    className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#B88D1D]"
+                    className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#9E7D32]"
                   />
                   <span>{useCase}</span>
                 </li>
@@ -156,7 +156,7 @@ export function IndustriesInteractive() {
                 <Link
                   key={label}
                   href={`/products?category=${catId}`}
-                  className="link-underline text-[#861B49]"
+                  className="link-underline text-[#1E324B]"
                 >
                   <span>{label}</span>
                   <ArrowUpRight className="h-3 w-3" />
@@ -174,7 +174,7 @@ export function IndustriesInteractive() {
             className="link-underline shrink-0 text-sm font-semibold text-[#111827]"
           >
             <span>Discuss requirement</span>
-            <ArrowRight className="h-4 w-4 text-[#861B49]" />
+            <ArrowRight className="h-4 w-4 text-[#1E324B]" />
           </Link>
         </div>
       </div>
