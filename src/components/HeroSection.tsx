@@ -90,7 +90,7 @@ export function HeroSection() {
               className="hero-fade-up mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-slate-600 sm:text-base lg:text-lg md:mx-0"
               style={{ "--hero-delay": "0.58s" } as React.CSSProperties}
             >
-              Your Trusted Electronics Manufacturing Partner in Gandhinagar, Gujarat.
+              Dependable electronic and electrical components, manufactured directly from Sector-25, Gandhinagar.
             </p>
 
             {/* Interactive Category Selector Tabs (drives the live preview card on the right) */}
