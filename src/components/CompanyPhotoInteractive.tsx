@@ -31,22 +31,22 @@ const hotspots: Array<{
   {
     id: "brand",
     label: "GEM Signboard",
-    left: "38%",
-    top: "20%",
+    left: "31%",
+    top: "17%",
     icon: "building",
   },
   {
     id: "gst",
     label: "GST Registration",
-    left: "66%",
-    top: "46%",
+    left: "65%",
+    top: "42%",
     icon: "gst",
   },
   {
     id: "location",
     label: "Exact Location",
-    left: "56%",
-    top: "60%",
+    left: "50%",
+    top: "63%",
     icon: "map",
   },
 ];
