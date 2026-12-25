@@ -8,8 +8,8 @@ interface BrandLogoProps {
 }
 
 /**
- * Header & Footer brand lockup using the official Gard Electro-Mech ("GEM")
- * logo artwork (/images/gem-logo.jpg, 620x280).
+ * Header & Footer brand lockup using the enhanced HD official
+ * Gard Electro-Mech ("GEM") logo artwork (/images/gem-logo.png, 1528x680).
  * Uses `mix-blend-multiply` so its pure-white canvas blends seamlessly onto
  * white and light-neutral surfaces with zero box edge.
  */
@@ -27,14 +27,15 @@ export function BrandLogo({
       } ${className}`}
     >
       <Image
-        src="/images/gem-logo.jpg"
+        src="/images/gem-logo.png"
         alt="GEM — Gard Electro-Mech — Making better tomorrow... with you"
-        width={620}
-        height={280}
+        width={1528}
+        height={680}
+        quality={100}
         priority={!showTagline}
         className={
           showTagline
-            ? "h-16 w-auto object-contain mix-blend-multiply sm:h-[74px]"
+            ? "h-16 w-auto object-contain mix-blend-multiply sm:h-[76px]"
             : "h-11 w-auto object-contain mix-blend-multiply sm:h-[52px]"
         }
       />
@@ -43,7 +44,7 @@ export function BrandLogo({
 }
 
 /**
- * Highlighted static hero brand plaque presenting the authentic official
+ * Highlighted static hero brand plaque presenting the enhanced HD official
  * Gard Electro-Mech ("GEM") logo artwork cleanly with balanced spacing.
  */
 export function SignboardLogoLockup({ className = "" }: { className?: string }) {
@@ -51,14 +52,15 @@ export function SignboardLogoLockup({ className = "" }: { className?: string }) 
     <div
       className={`flex w-full flex-col items-center justify-center bg-white px-5 py-6 sm:px-7 sm:py-8 ${className}`}
     >
-      <div className="relative w-full max-w-[400px]">
+      <div className="relative w-full max-w-[420px]">
         <Image
-          src="/images/gem-logo.jpg"
+          src="/images/gem-logo.png"
           alt="GEM — Gard Electro-Mech — Making better tomorrow... with you"
-          width={620}
-          height={280}
+          width={1528}
+          height={680}
+          quality={100}
           priority
-          sizes="(max-width: 768px) 90vw, 420px"
+          sizes="(max-width: 768px) 92vw, 440px"
           className="h-auto w-full object-contain mix-blend-multiply"
         />
       </div>
