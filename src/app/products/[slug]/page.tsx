@@ -99,8 +99,6 @@ export default async function ProductDetailPage({ params }: ProductDetailPagePro
           {/* Interactive Studio Product Photo Viewer */}
           <div className="lg:col-span-6">
             <ProductImageViewer
-              slug={product.slug}
-              name={product.name}
               src={product.image}
               alt={product.imageAlt}
               sku={product.sku}

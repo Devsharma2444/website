@@ -1,15 +1,12 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
-import dynamic from "next/dynamic";
+import React, { useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import {
   ArrowRight,
-  Box,
   Check,
   CheckCircle2,
-  ImageIcon,
   MessageCircle,
   Plus,
   X,
@@ -18,21 +15,6 @@ import { getCategoryById, type Product } from "@/data/products";
 import { buildProductWhatsAppMessage, buildWhatsAppUrl } from "@/lib/whatsapp";
 import { useQuote } from "@/components/QuoteContext";
 
-const Product3DViewer = dynamic(
-  () => import("@/components/Product3DViewer").then((m) => m.Product3DViewer),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="flex h-full w-full items-center justify-center bg-[#F4F5F7]">
-        <div className="flex flex-col items-center gap-2 text-slate-400">
-          <Box className="h-6 w-6 animate-pulse text-[#861B49]" />
-          <span className="text-xs font-medium">Loading 3D View...</span>
-        </div>
-      </div>
-    ),
-  }
-);
-
 interface QuickViewModalProps {
   product: Product | null;
   onClose: () => void;
@@ -40,12 +22,6 @@ interface QuickViewModalProps {
 
 export function QuickViewModal({ product, onClose }: QuickViewModalProps) {
   const { addItem, hasItem } = useQuote();
-  const [viewMode, setViewMode] = useState<"3d" | "photo">("3d");
-
-  // Always open newly selected products right in interactive 3D view
-  useEffect(() => {
-    if (product) setViewMode("3d");
-  }, [product]);
 
   useEffect(() => {
     if (!product) return;
@@ -93,59 +69,15 @@ export function QuickViewModal({ product, onClose }: QuickViewModalProps) {
           <X className="h-4 w-4" />
         </button>
 
-        {/* Interactive 3D / Photo side */}
-        <div className="relative aspect-[4/3] bg-surface-card md:col-span-6 md:aspect-auto md:min-h-[440px]">
-          {viewMode === "3d" ? (
-            <Product3DViewer
-              slug={product.slug}
-              name={product.name}
-              fallbackSrc={product.image}
-            />
-          ) : (
-            <Image
-              src={product.image}
-              alt={product.imageAlt}
-              fill
-              sizes="(max-width: 768px) 100vw, 450px"
-              className="object-cover"
-            />
-          )}
-
-          {/* Crisp mode switcher */}
-          <div
-            className="absolute left-3.5 top-3.5 z-10 inline-flex rounded-full border border-slate-200/90 bg-white/95 p-0.5 shadow-sm backdrop-blur-sm"
-            role="tablist"
-            aria-label="Quick view media mode"
-          >
-            <button
-              type="button"
-              role="tab"
-              aria-selected={viewMode === "3d"}
-              onClick={() => setViewMode("3d")}
-              className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-[11px] font-semibold transition-all ${
-                viewMode === "3d"
-                  ? "bg-[#111827] text-white"
-                  : "text-slate-600 hover:text-[#111827]"
-              }`}
-            >
-              <Box className="h-3 w-3" />
-              <span>3D</span>
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={viewMode === "photo"}
-              onClick={() => setViewMode("photo")}
-              className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-[11px] font-semibold transition-all ${
-                viewMode === "photo"
-                  ? "bg-[#111827] text-white"
-                  : "text-slate-600 hover:text-[#111827]"
-              }`}
-            >
-              <ImageIcon className="h-3 w-3" />
-              <span>Photo</span>
-            </button>
-          </div>
+        {/* Image side */}
+        <div className="relative aspect-[4/3] bg-surface-card md:col-span-6 md:aspect-auto md:min-h-[420px]">
+          <Image
+            src={product.image}
+            alt={product.imageAlt}
+            fill
+            sizes="(max-width: 768px) 100vw, 450px"
+            className="object-cover"
+          />
         </div>
 
         {/* Details side */}
