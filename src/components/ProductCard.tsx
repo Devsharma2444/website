@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight, Check, Eye, Plus } from "lucide-react";
+import { ArrowUpRight, Box, Check, Eye, Plus } from "lucide-react";
 import { getCategoryById, type Product } from "@/data/products";
 import { useQuote } from "@/components/QuoteContext";
 
@@ -35,6 +35,28 @@ export function ProductCard({ product, onQuickView }: ProductCardProps) {
             className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
           />
         </Link>
+
+        {/* Subtle 3D View indicator badge opening directly in interactive 3D */}
+        {onQuickView ? (
+          <button
+            type="button"
+            onClick={() => onQuickView(product)}
+            aria-label={`Inspect ${product.name} in 3D`}
+            className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full border border-slate-200/90 bg-white/95 px-2.5 py-1 text-[10.5px] font-semibold text-[#111827] shadow-sm backdrop-blur-sm transition-all duration-200 hover:border-[#861B49] hover:text-[#861B49]"
+          >
+            <Box className="h-3 w-3 text-[#861B49]" />
+            <span>3D</span>
+          </button>
+        ) : (
+          <Link
+            href={`/products/${product.slug}`}
+            aria-label={`View ${product.name} in 3D`}
+            className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full border border-slate-200/90 bg-white/95 px-2.5 py-1 text-[10.5px] font-semibold text-[#111827] shadow-sm backdrop-blur-sm transition-all duration-200 hover:border-[#861B49] hover:text-[#861B49]"
+          >
+            <Box className="h-3 w-3 text-[#861B49]" />
+            <span>3D</span>
+          </Link>
+        )}
 
         {/* Minimal Quick View control gliding softly up on hover/focus */}
         {onQuickView && (

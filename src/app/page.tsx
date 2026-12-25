@@ -105,7 +105,7 @@ export default function HomePage() {
 
             {/* Right column: Official Static Gard Electro-Mech Plaque (single clean frame) */}
             <div className="lg:col-span-5">
-              <GearFrame className="max-w-[440px]" />
+              <GearFrame className="max-w-[480px]" />
             </div>
           </div>
 

@@ -179,15 +179,15 @@ export function BrandLogo({
 export function SignboardLogoLockup({ className = "" }: { className?: string }) {
   return (
     <div
-      className={`flex w-full flex-col items-center justify-center bg-gradient-to-b from-white via-[#FBFBFC] to-[#F3F4F7] px-5 py-5 sm:px-8 sm:py-6 ${className}`}
+      className={`flex w-full flex-col items-center justify-center bg-gradient-to-b from-white via-[#FCFBFD] to-[#F7F3F5] px-6 py-6 sm:px-9 sm:py-8 ${className}`}
     >
       {/* Emblem + GEM + tagline row — exact horizontal signboard proportion */}
-      <div className="flex w-full items-center justify-center gap-3 sm:gap-5">
-        <BrandMark className="h-14 w-14 shrink-0 sm:h-20 sm:w-20" />
+      <div className="flex w-full items-center justify-center gap-3.5 sm:gap-5">
+        <BrandMark className="h-16 w-16 shrink-0 sm:h-[88px] sm:w-[88px]" />
         <div className="flex min-w-0 flex-1 flex-col items-stretch justify-center">
-          <GemWordmarkSvg className="h-auto w-full max-h-11" fill="#8E1C4D" />
-          <div className="mt-1.5 rounded-[4px] bg-[#868990] px-2.5 py-1 text-center">
-            <span className="block whitespace-nowrap text-[8px] font-medium tracking-[0.025em] text-white sm:text-[11px]">
+          <GemWordmarkSvg className="h-auto w-full max-h-12" fill="#861B49" />
+          <div className="mt-2 rounded-[5px] bg-[#5E636D] px-2.5 py-1 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.14)]">
+            <span className="block whitespace-nowrap text-[8.5px] font-semibold tracking-[0.025em] text-white sm:text-[11px]">
               Making Better Tomorrow... with you
             </span>
           </div>
@@ -195,16 +195,16 @@ export function SignboardLogoLockup({ className = "" }: { className?: string }) 
       </div>
 
       {/* Signature full-width single-line maroon GARD ELECTRO-MECH bar */}
-      <div className="mt-3.5 w-full rounded-lg bg-gradient-to-r from-[#78153E] via-[#8E1C4D] to-[#78153E] px-3 py-2 text-center shadow-[0_6px_16px_-6px_rgba(142,28,77,0.45)] sm:mt-4 sm:px-4 sm:py-2.5">
-        <span className="block whitespace-nowrap font-display text-[15px] font-bold uppercase tracking-[0.07em] text-white sm:text-xl sm:tracking-[0.11em]">
+      <div className="mt-4 w-full rounded-lg bg-gradient-to-r from-[#6B1238] via-[#8E1C4D] to-[#6B1238] px-3 py-2.5 text-center ring-1 ring-[#D4AA37]/30 shadow-[0_12px_26px_-10px_rgba(134,27,73,0.6),inset_0_1px_0_rgba(255,255,255,0.16)] sm:mt-5 sm:px-4 sm:py-3">
+        <span className="block whitespace-nowrap font-display text-[15.5px] font-bold uppercase tracking-[0.08em] text-white sm:text-[21px] sm:tracking-[0.11em]">
           Gard Electro-Mech
         </span>
       </div>
 
-      <span className="mt-2.5 text-center font-sans text-[9px] font-semibold uppercase tracking-[0.15em] text-[#64748B]">
+      <span className="mt-4 w-full border-t border-[#861B49]/12 pt-3 text-center font-sans text-[9.5px] font-semibold uppercase tracking-[0.16em] text-[#334155]">
         Electronics &amp; Electrical Manufacturing
         <br />
-        Gandhinagar, Gujarat
+        <span className="text-[#861B49]">Gandhinagar, Gujarat</span>
       </span>
     </div>
   );
