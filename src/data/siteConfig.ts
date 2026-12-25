@@ -18,7 +18,7 @@ export const siteConfig = {
     defaultTitle: "Gard Electro-Mech | Electronics & Electrical Manufacturer in Gandhinagar",
     titleTemplate: "%s | Gard Electro-Mech",
     description:
-      "Gard Electro-Mech is a Gandhinagar-based electronics and electrical components manufacturer established in 2015, manufacturing PCBs, electronic buzzers, coils, water saver alarms, and LED lights.",
+      "Gard Electro-Mech is a Gandhinagar-based electronics and electrical components manufacturer established in 2015, manufacturing electronic buzzers, coils, water saver alarms, and LED lights.",
   },
 
   address: {
@@ -91,7 +91,7 @@ export const siteConfig = {
       badgeTone: "blue" as const,
       title: "Multiple Product Categories",
       description:
-        "PCBs, electronic buzzers, coils, water saver alarms, LED lights, and allied components.",
+        "Electronic buzzers, coils, water saver alarms, LED lights, and allied components.",
     },
     {
       badge: "Origin",
@@ -139,7 +139,7 @@ export const siteConfig = {
   aboutCopy: {
     heading: "About Gard Electro-Mech",
     description:
-      "Gard Electro-Mech is a Gandhinagar-based electronics and electrical products manufacturer established in 2015. We manufacture a diverse range of electronic products, including PCBs, buzzers, coils, water saver alarms and LED lighting solutions. Our focus is on delivering reliable products and building long-term business relationships with our customers.",
+      "Gard Electro-Mech is a Gandhinagar-based electronics and electrical products manufacturer established in 2015. We manufacture a diverse range of electronic products, including buzzers, coils, water saver alarms and LED lighting solutions. Our focus is on delivering reliable products and building long-term business relationships with our customers.",
   },
 } as const;
 
@@ -187,9 +187,9 @@ export const industriesAndApplications: IndustryApplication[] = [
     id: "electronic-devices-appliances",
     title: "Consumer Electronics & Appliances",
     description:
-      "Core electronic components—including circuit boards, coils, and acoustic buzzers—used across compact electrical devices and appliances.",
+      "Core electronic components—including coils, acoustic buzzers, and alert modules—used across compact electrical devices and appliances.",
     icon: "cpu",
-    relevantCategories: ["PCB", "Electronic Buzzers", "Electronic Coils"],
+    relevantCategories: ["Electronic Buzzers", "Electronic Coils"],
     typicalUseCases: [
       "Internal control and signal circuit assemblies",
       "Audible notification tones and feedback alerts",
@@ -202,11 +202,11 @@ export const industriesAndApplications: IndustryApplication[] = [
     description:
       "Panel-mounted buzzers, surface-mount hooters, and component assemblies suited for equipment signaling and electrical enclosures.",
     icon: "gauge",
-    relevantCategories: ["Electronic Buzzers", "PCB", "Electronic Coils"],
+    relevantCategories: ["Electronic Buzzers", "Electronic Coils"],
     typicalUseCases: [
       "Audible status and warning alerts on equipment panels",
       "Machine indicator hooter boxes",
-      "Custom PCB-based panel sub-assemblies",
+      "Panel-mounted electromagnetic coil assemblies",
     ],
   },
   {
@@ -228,7 +228,7 @@ export const industriesAndApplications: IndustryApplication[] = [
     description:
       "B2B buyers seeking direct communication with the manufacturer for recurring electronic and electrical component requirements.",
     icon: "wrench",
-    relevantCategories: ["PCB", "Electronic Coils", "Electronic Buzzers"],
+    relevantCategories: ["Electronic Coils", "Electronic Buzzers"],
     typicalUseCases: [
       "Direct quote requests with required quantities",
       "Multi-category electronic component sourcing",

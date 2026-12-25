@@ -254,8 +254,8 @@ export function HeroSection() {
                 </div>
               </div>
 
-              {/* Whisper-thin progress indicator across the 5 categories */}
-              <div className="grid grid-cols-5 gap-px bg-slate-100">
+              {/* Whisper-thin progress indicator across the categories */}
+              <div className="grid grid-cols-4 gap-px bg-slate-100">
                 {productCategories.map((cat, idx) => (
                   <button
                     key={cat.id}

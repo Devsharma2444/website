@@ -75,7 +75,7 @@ export default function HomePage() {
               <ul className="mt-7 divide-y divide-slate-200/80 border-y border-slate-200/80 text-sm text-[#111827]">
                 {[
                   "B2B & B2C manufacturing and direct product enquiries",
-                  "Five core product categories plus allied electronic components",
+                  "Four core product categories plus allied electronic components",
                   "Direct coordination from Sector 25, GIDC Rd, Gandhinagar",
                 ].map((point) => (
                   <li key={point} className="flex items-center gap-3 py-3.5">

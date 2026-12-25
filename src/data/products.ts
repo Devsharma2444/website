@@ -13,7 +13,6 @@
  */
 
 export type ProductCategoryId =
-  | "pcb"
   | "electronic-buzzers"
   | "electronic-coils"
   | "water-saver-alarm"
@@ -53,15 +52,6 @@ export interface Product {
 
 export const productCategories: ProductCategory[] = [
   {
-    id: "pcb",
-    name: "PCB (Printed Circuit Boards)",
-    shortName: "PCB",
-    description:
-      "Electronic circuit boards and PCB-related manufacturing products.",
-    badgeTone: "blue",
-    featuredImage: "/images/product-pcb.jpg",
-  },
-  {
     id: "electronic-buzzers",
     name: "Electronic Buzzers",
     shortName: "Buzzers",
@@ -97,39 +87,6 @@ export const productCategories: ProductCategory[] = [
 ];
 
 export const products: Product[] = [
-  {
-    slug: "printed-circuit-boards-pcb",
-    sku: "GEM-PCB-01",
-    name: "Printed Circuit Boards (PCB)",
-    categoryId: "pcb",
-    shortDescription:
-      "Electronic circuit boards and PCB-related manufacturing products for varied electrical and electronic builds.",
-    overview:
-      "Gard Electro-Mech manufactures electronic circuit boards and PCB-related products tailored for customer enquiries across B2B and B2C applications. Share your board requirements or enquiry details directly with our team in Gandhinagar to discuss availability and specifications.",
-    image: "/images/product-pcb.jpg",
-    imageAlt:
-      "Navy blue and emerald green bare and assembled Printed Circuit Boards (PCB) by Gard Electro-Mech",
-    enquiryLabel: "PCB (Printed Circuit Boards)",
-    highlights: [
-      "Direct enquiry with the manufacturer",
-      "Suitable for electronic and electrical product assemblies",
-      "Available for discussion on recurring and batch requirements",
-    ],
-    applications: [
-      "Consumer electronics and appliance control circuits",
-      "Alert, alarm, and indicator modules",
-      "General electrical sub-assemblies",
-    ],
-    specifications: [
-      { label: "Board Type / Layers", value: "Editable placeholder — confirm on enquiry", isPlaceholder: true },
-      { label: "Substrate / Material", value: "Editable placeholder — confirm on enquiry", isPlaceholder: true },
-      { label: "Board Finish & Color", value: "Editable placeholder — confirm on enquiry", isPlaceholder: true },
-      { label: "Dimensions / Thickness", value: "As per customer requirement / confirm on enquiry", isPlaceholder: true },
-      { label: "Minimum Order Quantity", value: "Editable placeholder — confirm on enquiry", isPlaceholder: true },
-      { label: "Packaging & Lead Time", value: "Provided upon business enquiry", isPlaceholder: true },
-    ],
-    featured: true,
-  },
   {
     slug: "gem-water-saver-alarm",
     sku: "GEM-WSA-01",

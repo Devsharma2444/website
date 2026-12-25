@@ -17,7 +17,7 @@ const faqItems: FaqItem[] = [
   {
     question: "Which electronic and electrical product categories do you manufacture?",
     answer:
-      "Gard Electro-Mech manufactures Printed Circuit Boards (PCBs), Electronic Buzzers & Hooters, Electronic Coils, Water Saver Alarm Systems (including float sensor assemblies), LED Lights, and allied electronic components.",
+      "Gard Electro-Mech manufactures Electronic Buzzers & Hooters, Electronic Coils, Water Saver Alarm Systems (including float sensor assemblies), LED Lights, and allied electronic components.",
   },
   {
     question: "How do I confirm exact product specifications and pricing?",

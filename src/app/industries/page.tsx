@@ -6,7 +6,7 @@ import { EnquiryProcess } from "@/components/EnquiryProcess";
 export const metadata: Metadata = {
   title: "Industries & Applications",
   description:
-    "Typical application areas for Gard Electro-Mech products including PCBs, electronic buzzers, coils, water saver alarms, and LED lighting solutions.",
+    "Typical application areas for Gard Electro-Mech products including electronic buzzers, coils, water saver alarms, and LED lighting solutions.",
 };
 
 export default function IndustriesPage() {
@@ -21,7 +21,7 @@ export default function IndustriesPage() {
             </h1>
             <div className="mt-4 h-[2px] w-12 bg-[#9E7D32]" />
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-              Explore common B2B and B2C application areas for Printed Circuit Boards,
+              Explore common B2B and B2C application areas for electronic buzzers,
               electronic buzzers, coils, water saver alarms, and LED lighting products.
             </p>
           </div>

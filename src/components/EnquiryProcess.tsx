@@ -10,7 +10,7 @@ const steps = [
     title: "Browse or Shortlist",
     short: "Pick items from our catalogue",
     detail:
-      "Explore PCBs, electronic buzzers, hooters, coils, water saver alarms, float sensors, and LED bulbs. Use \"Add to Quote\" to collect multiple items into one shortlist.",
+      "Explore electronic buzzers, hooters, coils, water saver alarms, float sensors, and LED bulbs. Use \"Add to Quote\" to collect multiple items into one shortlist.",
     icon: ClipboardList,
     actionLabel: "Open Catalogue",
     actionHref: "/products",

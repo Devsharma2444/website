@@ -76,7 +76,7 @@ export function Footer() {
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-slate-500">
               Gandhinagar-based electronics and electrical products manufacturer established
-              in {siteConfig.establishedYear}, producing PCBs, buzzers, coils, water saver
+              in {siteConfig.establishedYear}, producing buzzers, coils, water saver
               alarms, LED lights, and allied components.
             </p>
 

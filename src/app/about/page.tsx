@@ -54,7 +54,7 @@ export default function AboutPage() {
               </p>
               <p className="mt-3 text-base leading-relaxed text-slate-600">
                 Rather than limiting enquiries to a single item, we manufacture a versatile
-                catalogue spanning Printed Circuit Boards, electronic buzzers and hooters,
+                catalogue spanning electronic buzzers and hooters,
                 electronic coils, water saver alarm systems, LED lights, and allied electrical
                 components.
               </p>

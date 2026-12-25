@@ -34,7 +34,6 @@ export const metadata: Metadata = {
     "Gard Electromech",
     "electronics manufacturer Gandhinagar",
     "electrical components manufacturer Gujarat",
-    "PCB manufacturer Gandhinagar",
     "electronic buzzer manufacturer",
     "electronic coils",
     "water saver alarm",

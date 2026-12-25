@@ -304,7 +304,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
             <div className="px-4 py-12 text-center">
               <p className="text-sm font-semibold text-[#111827]">No matching results</p>
               <p className="mt-1 text-xs text-slate-500">
-                Try &ldquo;PCB&rdquo;, &ldquo;Buzzer&rdquo;, &ldquo;GST&rdquo;, or &ldquo;WhatsApp&rdquo;.
+                Try &ldquo;Buzzer&rdquo;, &ldquo;Coils&rdquo;, &ldquo;GST&rdquo;, or &ldquo;WhatsApp&rdquo;.
               </p>
             </div>
           ) : (

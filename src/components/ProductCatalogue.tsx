@@ -62,7 +62,7 @@ export function ProductCatalogue({
     <div>
       {/* Optional minimal hairline category selector strip for /products */}
       {showCategoryCards && (
-        <div className="mb-10 grid grid-cols-1 border-y border-slate-200 divide-y divide-slate-200 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-5 lg:divide-x">
+        <div className="mb-10 grid grid-cols-1 border-y border-slate-200 divide-y divide-slate-200 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
           {productCategories.map((category) => {
             const count = products.filter((p) => p.categoryId === category.id).length;
             const active = selectedCategory === category.id;

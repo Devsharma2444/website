@@ -8,7 +8,7 @@ import { buildWhatsAppUrl } from "@/lib/whatsapp";
 export const metadata: Metadata = {
   title: "Products Catalogue",
   description:
-    "Browse electronic and electrical products manufactured by Gard Electro-Mech in Gandhinagar: PCBs, electronic buzzers, hooters, coils, water saver alarms, float sensors, and LED lights.",
+    "Browse electronic and electrical products manufactured by Gard Electro-Mech in Gandhinagar: electronic buzzers, hooters, coils, water saver alarms, float sensors, and LED lights.",
 };
 
 interface ProductsPageProps {
@@ -30,7 +30,7 @@ export default async function ProductsPage({ searchParams }: ProductsPageProps) 
               </h1>
               <div className="mt-4 h-[2px] w-12 bg-[#9E7D32]" />
               <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
-                Browse all five core categories manufactured by Gard Electro-Mech. Select any
+                Browse all four core categories manufactured by Gard Electro-Mech. Select any
                 item to view details or submit a direct B2B/B2C enquiry.
               </p>
             </div>
