@@ -38,6 +38,7 @@ export const siteConfig = {
   gstNumber: "24APPPS9890C1Z9",
 
   contact: {
+    contactPerson: "Gopal Sharma",
     phoneDisplay: "+91 88498 95029",
     phoneHref: "+918849895029",
     isPhonePlaceholder: false,

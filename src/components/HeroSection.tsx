@@ -10,6 +10,7 @@ import {
   ChevronRight,
   MessageCircle,
   Phone,
+  User,
 } from "lucide-react";
 import { siteConfig } from "@/data/siteConfig";
 import { productCategories, products } from "@/data/products";
@@ -162,6 +163,11 @@ export function HeroSection() {
               className="hero-fade-up mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-slate-200/80 pt-5 text-xs text-slate-500 md:justify-start"
               style={{ "--hero-delay": "0.86s" } as React.CSSProperties}
             >
+              <span className="inline-flex items-center gap-1.5 font-medium text-[#111827]">
+                <User className="h-3.5 w-3.5 text-[#9E7D32]" />
+                <span>{siteConfig.contact.contactPerson}</span>
+              </span>
+              <span aria-hidden="true" className="hidden h-3 w-px bg-slate-200 sm:inline-block" />
               <a
                 href={`tel:${siteConfig.contact.phoneHref}`}
                 className="inline-flex items-center gap-1.5 font-medium text-[#111827] transition-colors hover:text-[#1E324B]"

@@ -10,6 +10,7 @@ import {
   MapPin,
   MessageCircle,
   Phone,
+  User,
 } from "lucide-react";
 import { siteConfig } from "@/data/siteConfig";
 import { productCategories } from "@/data/products";
@@ -164,6 +165,12 @@ export function Footer() {
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#9E7D32]" />
                 <span>{siteConfig.address.full}</span>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <User className="h-4 w-4 shrink-0 text-slate-400" />
+                <span className="font-medium text-[#111827]">
+                  {siteConfig.contact.contactPerson}
+                </span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-slate-400" />

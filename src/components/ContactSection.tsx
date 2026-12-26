@@ -109,7 +109,12 @@ export function ContactSection({
                 <div className="flex items-start gap-3 py-4">
                   <Phone className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
                   <div className="min-w-0 flex-1">
-                    <p className="font-semibold text-[#111827]">Phone Number</p>
+                    <p className="font-semibold text-[#111827]">
+                      Phone Number{" "}
+                      <span className="font-normal text-slate-400">
+                        · {siteConfig.contact.contactPerson}
+                      </span>
+                    </p>
                     <div className="mt-0.5 flex items-center gap-2">
                       <a
                         href={`tel:${siteConfig.contact.phoneHref}`}
