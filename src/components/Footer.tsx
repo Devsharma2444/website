@@ -37,37 +37,6 @@ export function Footer() {
   return (
     <footer className="border-t border-slate-200 bg-[#F7F8FA] text-slate-600">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
-        {/* Clean open CTA row separated by a single bottom hairline */}
-        <div className="mb-14 flex flex-col items-start justify-between gap-6 border-b border-slate-200 pb-12 lg:flex-row lg:items-center">
-          <div className="max-w-xl">
-            <h2 className="font-display text-2xl font-semibold tracking-[-0.025em] text-[#111827] sm:text-3xl">
-              Need Reliable Electronic Components?
-            </h2>
-            <p className="mt-2 text-sm leading-relaxed text-slate-500 sm:text-base">
-              Connect directly with Gard Electro-Mech in Gandhinagar for B2B bulk orders,
-              product details, and individual enquiries.
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-3">
-            <Link
-              href="/contact"
-              className="btn-sheen inline-flex items-center gap-2 rounded-full bg-[#111827] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E324B]"
-            >
-              <span>Get a Business Enquiry</span>
-              <ArrowUpRight className="h-4 w-4" />
-            </Link>
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-2.5 text-sm font-semibold text-[#111827] transition-colors hover:border-[#15803D] hover:text-[#15803D]"
-            >
-              <MessageCircle className="h-4 w-4 text-[#15803D]" />
-              <span>WhatsApp</span>
-            </a>
-          </div>
-        </div>
-
         {/* Main footer grid */}
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand info */}
