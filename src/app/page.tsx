@@ -18,37 +18,6 @@ export default function HomePage() {
       <HeroSection />
 
       {/* ================================================================
-          PRODUCTS CATALOGUE
-          ================================================================ */}
-      <section id="products" className="py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <div className="mb-10 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
-              <div className="max-w-2xl">
-                <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#0B1220] sm:text-[2.75rem] sm:leading-[1.08]">
-                  Manufactured Electronics &amp;{" "}
-                  <span className="text-[#4A5C73]">Electrical Products</span>
-                </h2>
-                <p className="mt-3 text-base text-slate-500">
-                  Switch between grid and list views, filter by category, preview details, or
-                  shortlist multiple items for one combined quote.
-                </p>
-              </div>
-              <Link
-                href="/products"
-                className="link-underline group w-fit pb-1 text-sm font-semibold text-[#111827]"
-              >
-                <span>Open Full Catalogue</span>
-                <ArrowUpRight className="h-4 w-4 text-[#1E324B]" />
-              </Link>
-            </div>
-          </Reveal>
-
-          <ProductCatalogue />
-        </div>
-      </section>
-
-      {/* ================================================================
           ABOUT US — Real Company Entrance Photo + Clean Editorial Copy
           ================================================================ */}
       <section id="about" className="border-y border-slate-200/80 bg-[#F7F8FA] py-16 sm:py-24">
@@ -104,9 +73,40 @@ export default function HomePage() {
       </section>
 
       {/* ================================================================
+          PRODUCTS CATALOGUE
+          ================================================================ */}
+      <section id="products" className="py-16 sm:py-24">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="mb-10 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+              <div className="max-w-2xl">
+                <h2 className="font-display text-3xl font-semibold tracking-[-0.03em] text-[#0B1220] sm:text-[2.75rem] sm:leading-[1.08]">
+                  Manufactured Electronics &amp;{" "}
+                  <span className="text-[#4A5C73]">Electrical Products</span>
+                </h2>
+                <p className="mt-3 text-base text-slate-500">
+                  Switch between grid and list views, filter by category, preview details, or
+                  shortlist multiple items for one combined quote.
+                </p>
+              </div>
+              <Link
+                href="/products"
+                className="link-underline group w-fit pb-1 text-sm font-semibold text-[#111827]"
+              >
+                <span>Open Full Catalogue</span>
+                <ArrowUpRight className="h-4 w-4 text-[#1E324B]" />
+              </Link>
+            </div>
+          </Reveal>
+
+          <ProductCatalogue />
+        </div>
+      </section>
+
+      {/* ================================================================
           INDUSTRIES / APPLICATIONS — Interactive Split Explorer
           ================================================================ */}
-      <section className="py-16 sm:py-24">
+      <section className="border-t border-slate-200/80 bg-[#F7F8FA] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="mb-10 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
@@ -137,7 +137,7 @@ export default function HomePage() {
       {/* ================================================================
           CONTACT & BUSINESS ENQUIRY
           ================================================================ */}
-      <div className="border-t border-slate-200/80 bg-[#F7F8FA]">
+      <div className="border-t border-slate-200/80 bg-white">
         <ContactSection compact />
       </div>
     </div>
